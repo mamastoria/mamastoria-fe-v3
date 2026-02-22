@@ -1,0 +1,109 @@
+include: package:flutter_lints/flutter.yaml
+
+formatter:
+  page_width: 100
+
+linter:
+  rules:
+    # Prefer using const where possible
+    prefer_const_constructors: true
+    prefer_const_constructors_in_immutables: true
+    prefer_const_declarations: true
+    prefer_const_literals_to_create_immutables: true
+
+    # Additional useful rules
+    avoid_print: true
+    unnecessary_this: true
+    always_use_package_imports: true
+    require_trailing_commas: true
+    sort_child_properties_last: true
+    use_key_in_widget_constructors: true
+    prefer_final_locals: true
+
+    # Performance-focused rules
+    avoid_unnecessary_containers: true
+    avoid_redundant_argument_values: true
+    avoid_returning_null_for_void: true
+    prefer_final_fields: true
+    prefer_final_in_for_each: true
+    use_decorated_box: true
+    use_colored_box: true
+    avoid_empty_else: true
+    avoid_init_to_null: true
+    avoid_null_checks_in_equality_operators: true
+    prefer_null_aware_operators: true
+    prefer_conditional_assignment: true
+    prefer_if_null_operators: true
+    prefer_is_empty: true
+    prefer_is_not_empty: true
+    unnecessary_null_aware_assignments: true
+    unnecessary_null_in_if_null_operators: true
+    unnecessary_statements: true
+    prefer_iterable_whereType: true
+    prefer_generic_function_type_aliases: true
+    avoid_function_literals_in_foreach_calls: true
+    prefer_for_elements_to_map_fromIterable: true
+    prefer_if_elements_to_conditional_expressions: true
+    prefer_spread_collections: true
+    avoid_types_as_parameter_names: true
+    avoid_renaming_method_parameters: true
+    avoid_equals_and_hash_code_on_mutable_classes: true
+    prefer_mixin: true
+    avoid_implementing_value_types: true
+    avoid_unused_constructor_parameters: true
+    avoid_positional_boolean_parameters: true
+    avoid_private_typedef_functions: true
+    prefer_typing_uninitialized_variables: true
+    avoid_returning_null: true
+    avoid_js_rounded_ints: true
+    diagnostic_describe_all_properties: true
+    prefer_asserts_in_initializer_lists: true
+    prefer_constructors_over_static_methods: true
+    prefer_expression_function_bodies: true
+    prefer_function_declarations_over_variables: true
+    prefer_initializing_formals: true
+    prefer_inlined_adds: true
+    prefer_int_literals: true
+    prefer_interpolation_to_compose_strings: true
+    sort_constructors_first: true
+    sort_unnamed_constructors_first: true
+    unawaited_futures: true
+    unnecessary_await_in_return: true
+    unnecessary_lambdas: true
+    unnecessary_overrides: true
+    unnecessary_parenthesis: true
+    use_function_type_syntax_for_parameters: true
+    use_rethrow_when_possible: true
+    use_setters_to_change_properties: true
+    use_string_buffers: true
+    use_to_and_as_if_applicable: true
+    void_checks: true
+
+analyzer:
+  exclude:
+    - build/**
+    - .dart_tool/**
+    - lib/**.g.dart
+    - lib/**.freezed.dart
+
+  plugins:
+    - custom_lint
+
+  errors:
+    invalid_annotation_target: ignore
+    unused_import: warning
+    unused_local_variable: warning
+    unused_field: warning
+    dead_code: warning
+    # Downgrade noisy style lints to info (blue hints, not red errors)
+    prefer_const_constructors: info
+    prefer_const_literals_to_create_immutables: info
+    prefer_expression_function_bodies: info
+    diagnostic_describe_all_properties: info
+    avoid_redundant_argument_values: info
+    use_decorated_box: info
+    use_colored_box: info
+    sort_constructors_first: info
+    prefer_int_literals: info
+    deprecated_member_use: info
+    unnecessary_import: info

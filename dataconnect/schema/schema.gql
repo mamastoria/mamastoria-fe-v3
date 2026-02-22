@@ -1,0 +1,4 @@
+type Notification @table(name: "notifications", key: ["id"]) {
+  id: Int! @col(name: "id")
+  readAt: Timestamp @col(name: "read_at")
+}

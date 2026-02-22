@@ -1,0 +1,7 @@
+build
+.git
+.flutter-plugin-depedencies
+.dart_tool
+.idea
+mockoon.json
+*.log

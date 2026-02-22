@@ -1,0 +1,1197 @@
+{
+  "@@locale": "id",
+  "commonNext": "Selanjutnya",
+  "commonConfirm": "Konfirmasi",
+  "navHome": "Beranda",
+  "navCreateComic": "Buat Komik",
+  "navTopUp": "Top Up",
+  "navNotification": "Notifikasi",
+  "navProfile": "Profil",
+  "navReferral": "Referral",
+  "commonNow": "Sekarang",
+  "commonLanguage": "Bahasa",
+  "commonLogout": "Keluar",
+  "commonLogoutConfirmTitle": "Keluar dari MamaStoria?",
+  "commonLogoutConfirmContent": "Apakah anda yakin ingin keluar dari MamaStoria?",
+  "commonLogin": "Masuk",
+  "commonSignup": "Daftar",
+  "commonOr": "Atau",
+  "commonMonth": "Bulan",
+  "commonWithGoogle": "{text} dengan Google",
+  "commonWithApple": "{text} dengan Apple",
+  "commonForgotPassword": "Lupa kata sandi?",
+  "commonVerify": "Verifikasi",
+  "commonSending": "Mengirim...",
+  "commonSeconds": "{seconds} Detik",
+  "commonResend": "Kirim Ulang",
+  "commonLater": "Nanti",
+  "commonSendCode": "Kirim Kode",
+  "commonCurrentlyPopular": "Sedang Populer",
+  "commonRecentlyRead": "Terakhir Dibaca",
+  "commonSeeAll": "Lihat Semua",
+  "commonSeeMore": "Lihat Selengkapnya",
+  "commonLoadMore": "Muat Lebih Banyak",
+  "commonRetry": "Coba Lagi",
+  "commonBack": "Kembali",
+  "commonPrivacyPolicy": "Kebijakan Privasi",
+  "commonDeleteAccount": "Hapus Akun",
+  "commonDeleteAccountWarning": "Apakah Anda yakin ingin menghapus akun? Tindakan ini tidak dapat dibatalkan.",
+  "accountDeletedTitle": "Akun Dihapus",
+  "accountDeletedSubtitle": "Akun Anda telah berhasil dihapus. Terima kasih telah menggunakan MamaStoria. Kami berharap dapat bertemu lagi!",
+  "accountDeletedBackToLogin": "Kembali ke Login",
+  "accountDeletedRegister": "Buat Akun Baru",
+  "commonUntitledComic": "Komik tanpa judul",
+  "commonReadedTimes": "{count, plural, zero{Belum dibaca} other{Dibaca {count} kali}}",
+  "commonMonthShort": "/bln",
+  "commonYouGet": "Kamu Mendapatkan",
+  "commonSubscribePlan": "Berlangganan {planName}",
+  "@commonSubscribePlan": {
+    "placeholders": {
+      "planName": {
+        "type": "String"
+      }
+    }
+  },
+  "@commonReadedTimes": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "compact"
+      }
+    }
+  },
+  "errorGeneral": "Terjadi Kesalahan, silahkan coba lagi",
+  "errorGeneralTitle": "Terjadi Kesalahan",
+  "errorGeneralMessage": "Ada kesalahan tak terduga.\nSilakan coba lagi.",
+  "formFullNameLabel": "Nama Lengkap",
+  "formEmailLabel": "Email",
+  "formReferralCodeLabel": "Kode Referal",
+  "formPhoneNumberLabel": "Nomor Telepon",
+  "formPasswordLabel": "Kata Sandi",
+  "formPasswordHint": "Masukan kata sandi (min. 8 karakter)",
+  "formConfirmPasswordHint": "Ulangi kata sandi",
+  "formInputHint": "Masukan {value}",
+  "formConfirmPasswordErrorUnmatch": "Konfirmasi kata sandi berbeda. Pastikan keduanya sama.",
+  "formTellIdeaHint": "Ceritakan Apa Saja",
+  "homeSearchStory": "Cari Cerita",
+  "homeGreeting": "Mau baca cerita apa hari ini?",
+  "homeGreetingUser": "Halo, {name}",
+  "homeExplorePopular": "Jelajahi Komik Populer",
+  "homeExploreByGenre": "Jelajahi berdasarkan Genre",
+  "homeCreatorSearchHint": "Cari kreator favoritmu",
+  "genreFamilyKids": "Keluarga &\nAnak-anak",
+  "genreAdventureFantasy": "Petualangan &\nFantasi",
+  "genreComedyLifestyle": "Komedi &\nLifestyle",
+  "genreDramaInspiration": "Drama &\nInspirasi",
+  "commonSearch": "Cari",
+  "comicShareTitle": "Bagikan komik",
+  "comicShareOther": "Lainnya",
+  "comicCommentsTitle": "Komentar",
+  "comicLoginPrompt": "Login untuk melihat dan menambahkan komentar",
+  "comicSimilarComics": "Komik Serupa",
+  "comicOpenApp": "Buka Aplikasi",
+  "comicDownloadApp": "Download App",
+  "comicCopyLinkSuccess": "Link komik berhasil disalin",
+  "comicOpenAppError": "Gagal membuka aplikasi: {error}",
+  "comicReadAtMamaStoria": "Baca komik {title} di Mama Storia! {url}\n\nDownload sekarang!",
+  "onboardingPage1Title": "Jadikan Ceritamu menjadi Komik Digital",
+  "onboardingPage1Subtitle": "MamaStoria, dimana cinta dan cerita Ibu menginspirasi dunia",
+  "onboardingPage2Title": "Kreatif dan Menghasilkan",
+  "onboardingPage2Subtitle": "Terbitkan komik Ibu di MamaStoria, temani anak membaca, dan dapatkan penghasilan.",
+  "onboardingPage3Title": "Ajak Teman, Dapat Bonus!",
+  "onboardingPage3Subtitle": "Bagikan MamaStoria ke temanmu. Setiap teman yang bergabung, kamu bisa dapatkan hadiah menarik",
+  "onboardingToLoginAction": "Masuk ke MamaStoria",
+  "onboardingPostLoginCommissionTitle": "💰 Raih Cuan Tanpa Batas!",
+  "onboardingPostLoginCommissionSubtitle": "Dapatkan penghasilan tambahan dengan cara mudah",
+  "onboardingPostLoginCommissionReferFriend": "🤝 Ajak Teman Daftar & Top Up",
+  "onboardingPostLoginCommissionReferFriendValue": "Komisi 10 Token",
+  "onboardingPostLoginCommissionReadDownload": "⭐ Baca, Unduh, Cetak",
+  "onboardingPostLoginCommissionReadDownloadValue": "Komisi 0.25 Token per Baca",
+  "onboardingPostLoginCommissionTrending": "🚀 Konten Masuk Trending",
+  "onboardingPostLoginCommissionTrendingValue": "Bonus 5–50 Token",
+  "onboardingPostLoginCommissionDailyMission": "🎯 Misi Harian Kreator",
+  "onboardingPostLoginCommissionDailyMissionValue": "Bonus 1–5 Token per Misi",
+  "onboardingPostLoginCommissionFastWithdrawal": "🏦 Penarikan Dana Cepat",
+  "onboardingPostLoginCommissionFastWithdrawalValue": "Minimal 100 Token",
+  "onboardingPostLoginTokenUsageTitle": "📊 Ketentuan Penggunaan Token",
+  "onboardingPostLoginTokenUsageSubtitle": "Biaya token untuk setiap aktivitas",
+  "onboardingPostLoginTokenUsageCreateComic": "Buat Komik",
+  "onboardingPostLoginTokenUsageReadComic": "Baca/Tonton Komik",
+  "onboardingPostLoginTokenUsageCreateVideo": "Buat Video",
+  "onboardingPostLoginTokenUsageDownloadPdf": "Unduh PDF",
+  "onboardingPostLoginTokenUsageDownloadMp4": "Unduh MP4",
+  "onboardingPostLoginTokenUsagePrintHd": "Cetak HD",
+  "onboardingPostLoginTokenUsageRemoveWatermark": "Logo Sponsor",
+  "onboardingPostLoginTokenUsagePrintSouvenir": "Cetak Suvenir",
+  "onboardingPostLoginTokenUsageFooter": "Token otomatis terpotong saat menggunakan fitur.",
+  "onboardingPostLoginTokenPackagesTitle": "🎯 Paket Token Tersedia",
+  "onboardingPostLoginTokenPackagesSubtitle": "Pilih paket token untuk mulai berkarya",
+  "onboardingPostLoginTokenPackageBasicDesc": "Cocok untuk pemula",
+  "onboardingPostLoginTokenPackageStandardDesc": "Paling laris",
+  "onboardingPostLoginTokenPackagePremiumDesc": "Hemat banyak",
+  "onboardingPostLoginTokenPackageBusinessDesc": "Profesional",
+  "onboardingPostLoginTokenPackagePopular": "⭐ POPULER",
+  "onboardingPostLoginTokenPackagesFooter": "Token dapat dibeli melalui menu Top Up setelah registrasi",
+  "onboardingPostLoginStartNow": "Mulai Sekarang",
+  "loginTitle": "Masuk ke MamaStoria",
+  "loginPrompt": "Sudah bergabung? Yuk ",
+  "signupTitle": "Daftar & Mulai Cerita di MamaStoria!",
+  "signupPhoneNumberHelper": "Kami akan mengirim kode verifikasi ke nomor telepon anda untuk keamanan akun.",
+  "signupPrompt": "Baru di Mama Story? Yuk ",
+  "verificationTitle": "Masukan Kode Verifikasi",
+  "verificationOtpSent": "Kami sudah mengirimkan kode OTP ke nomor",
+  "verificationEnterCode": "Masukan kode tersebut untuk melanjutkan.",
+  "verificationOtpError": "ups code yang anda masukan salah, silahkan coba lagi",
+  "verificationNotReceived": "Tidak menerima kode?",
+  "forgotPasswordSubtitle": "Masukan nomor telepon yang terdaftar di Mama Story. Kami akan mengirimkan kode untuk mengatur ulang kata sandi.",
+  "changePasswordTitle": "Buat Kata Sandi baru",
+  "changePasswordSubtitle": "Kata sandi barumu harus berbeda dari kata sandi yang sebelumnya.",
+  "changePasswordCta": "Ganti Password",
+  "popupAccountNotVerifiedTitle": "Akun Belum Terverifikasi",
+  "popupAccountNotVerifiedSubtext": "Silakan verifikasi nomor teleponmu terlebih dahulu untuk bisa melanjutkan penggunaan Mama Story.",
+  "generateComicTitle": "Buat draft cerita",
+  "generateComicSubtitle": "Ceritakan Imajinasimu. Mama Storia akan mengubahnya menjadi komik yang seru dan penuh warna.",
+  "selectCharacterTitle": "Pilih Karakter",
+  "selectCharacterSubtitle": "Siapa tokoh utama di ceritamu? Pilih karakter yang akan menghidupkan kisah ini",
+  "selectStorySettingTitle": "Pilih Latar Cerita yang Menarik",
+  "selectStorySettingSubtitle": "Tentukan suasana ceritamu, taman, sekolah, hutan, atau dunia fantasi.",
+  "selectStorySettingCta": "Lihat Hasil Karyamu",
+  "processingDraftTitle": "Sedang Membuat Komikmu",
+  "processingDraftSubtext": "AI kami sedang mengubah ceritamu menjadi komik yang menarik. Ini mungkin memakan waktu beberapa saat.",
+  "processingDraftOptionStay": "Tunggu di Halaman Ini",
+  "processingDraftOptionLeave": "Keluar dan Lanjutkan Nanti",
+  "processingDraftNote": "Kamu akan menerima notifikasi begitu komikmu selesai dibuat.",
+  "downloadingComicTitle": "Sedang Mengunduh Komikmu",
+  "downloadingComicSubtext": "Tunggu sebentar, kami sedang menyiapkan komikmu untuk diunduh.",
+  "downloadCompleteTitle": "Unduhan Berhasil",
+  "downloadCompleteSubtext": "Download berhasil, file tersimpan di folder download",
+  "downloadCompleteCtaText": "Buka File",
+  "bannerSubscriptionTitle": "Akses semua komik mulai dari",
+  "referralTitle": "Bagikan Kode Referral Anda",
+  "referralSubtext": "Bagikan kode ini ke temanmu dan dapatkan hadiahnya!",
+  "referralCopySuccess": "Kode referral berhasil disalin!",
+  "referralCtaText": "Salin Kode",
+
+  "notificationDownloadSubtext": "Ketuk untuk melihat hasil unduhan",
+
+  "formatCurrency": "{value}",
+  "@formatCurrency": {
+    "description": "A message with a formatted int parameter",
+    "placeholders": {
+      "value": {
+        "type": "int",
+        "format": "currency",
+        "optionalParameters": {
+          "decimalDigits": 2
+        }
+      }
+    }
+  },
+  "formatCompact": "{count}",
+  "@formatCompact": {
+    "description": "A message with a formatted int parameter",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "compact"
+      }
+    }
+  },
+  "dateYMMMMd": "{date}",
+  "@dateYMMMMd": {
+    "placeholders": {
+      "date": {
+        "type": "DateTime",
+        "format": "yMMMMd"
+      }
+    }
+  },
+  "commonClose": "Tutup",
+  "commonIndonesian": "Bahasa Indonesia",
+  "commonEnglish": "Bahasa Inggris",
+  "commonSelectLanguage": "Pilih Bahasa",
+  "commonUser": "Pengguna",
+  "commonEdit": "Ubah",
+  "commonRating": "Rating",
+  "profileContactUs": "Hubungi Kami",
+  "profileContactUsPrompt": "Pilih cara hubungi kami:",
+  "profileEmailError": "Email tidak dapat dibuka",
+  "profileWhatsappError": "WhatsApp tidak dapat dibuka",
+  "profileFollowersCount": "{count} Pengikut",
+  "@profileFollowersCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "profileFollowingCount": "{count} Mengikuti",
+  "@profileFollowingCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "profileTokenBalance": "Saldo Token",
+  "profileTokenAmount": "{amount} Token",
+  "profileTopUp": "Top Up",
+  "profileCommunityInspirator": "Inspirator Komunitas",
+  "profileMyComics": "Komik Mu",
+  "profileTransactionHistory": "Riwayat Transaksi",
+  "profileCommission": "Komisi",
+  "profileWithdrawal": "Penarikan Dana",
+  "profileFamilyMode": "Mode Keluarga (Sosial)",
+  "profileFamilySettings": "Pengaturan Keluarga",
+  "profileFamilySettingsDesc": "Atur izin interaksi sosial (komentar & posting) untuk akun ini.",
+  "profileSocialFeatures": "Fitur Sosial",
+  "profileSocialFeaturesEnabledDesc": "Fitur Aktif: Pengguna dapat berkomentar dan berinteraksi. Pastikan dalam pengawasan orang tua.",
+  "profileSocialFeaturesDisabledDesc": "Fitur Non-aktif: Pengguna tidak dapat mengirim komentar. Mode aman untuk anak.",
+  "profileSelfMadeComics": "Komik Buatan Sendiri",
+  "profileSeeMyComics": "Lihat Komik Mu",
+  "profileDeleteAccountRequestSent": "Permintaan hapus akun terkirim. Admin akan memproses dalam 1x24 jam.",
+  "profileSocialFeaturesEnabled": "Fitur sosial diaktifkan",
+  "profileSocialFeaturesDisabled": "Fitur sosial dinonaktifkan",
+  "safetyParentalGateTitle": "Verifikasi Orang Tua",
+  "safetyParentalGatePrompt": "Untuk melanjutkan, silakan jawab pertanyaan berikut:",
+  "safetyParentalGateQuestion": "Berapa hasil dari {a} x {b}?",
+  "@safetyParentalGateQuestion": {
+    "placeholders": {
+      "a": { "type": "int" },
+      "b": { "type": "int" }
+    }
+  },
+  "safetyParentalGateInputHint": "Jawaban",
+  "safetyParentalGateError": "Jawaban salah. Coba lagi.",
+  "safetySafetyReminderTitle": "Pengingat Keamanan Online",
+  "safetySafetyReminderHeadline": "Tetap Aman Saat Berinteraksi!",
+  "safetySafetyReminderBullet1": "Jangan pernah membagikan informasi pribadi (nomor telepon, alamat, nama sekolah) kepada orang asing.",
+  "safetySafetyReminderBullet2": "Hati-hati berbicara dengan orang yang tidak kamu kenal.",
+  "safetySafetyReminderBullet3": "Laporkan perilaku yang tidak pantas atau mencurigakan.",
+  "safetySafetyReminderFooter": "Dengan mengaktifkan fitur ini, Anda (Orang Tua/Wali) menyetujui untuk mengizinkan interaksi sosial di aplikasi ini.",
+  "commonCancel": "Batal",
+  "commonUnderstandAndContinue": "Saya Mengerti & Lanjutkan",
+  "commonLoading": "Memuat...",
+  "commonProcessing": "Memproses...",
+  "commonPaymentProcessing": "Memproses pembayaran...",
+  "commonPaymentSuccess": "Pembayaran berhasil",
+  "commonPaymentFailed": "Pembayaran gagal atau dibatalkan",
+  "commonPaymentFailedWithError": "Pembayaran gagal: {error}",
+  "@commonPaymentFailedWithError": {
+    "placeholders": {
+      "error": {"type": "String"}
+    }
+  },
+  "commonSave": "Simpan",
+  "commonDelete": "Hapus",
+  "commonDeleteConfirmTitle": "Konfirmasi Penghapusan",
+  "commonDeleteConfirmContent": "Apakah Anda yakin ingin menghapus ini? Tindakan ini tidak dapat dibatalkan.",
+  "commonLoadingData": "Memuat data, mohon tunggu...",
+  "commonNoData": "Belum ada data",
+  "commonNoNotification": "Belum ada notifikasi",
+  "commonReadAll": "Baca Semua",
+  "commonService": "Layanan",
+  "commonMyComic": "Komik Mu",
+  "commonMonthShort": "/bulan",
+  "commonYouGet": "Kamu Mendapatkan",
+  "commonSubscribePlan": "Langganan {name}",
+  "@commonSubscribePlan": {
+    "placeholders": {
+      "name": {"type": "String"}
+    }
+  },
+  "commonErrorLoading": "Gagal memuat data: {error}",
+  "@commonErrorLoading": {
+    "placeholders": {
+      "error": {"type": "String"}
+    }
+  },
+  "commonDraftDeleted": "Komik berhasil dihapus",
+  "commonDraftDeleteFailed": "Gagal menghapus draft: {error}",
+  "@commonDraftDeleteFailed": {
+    "placeholders": {
+      "error": {"type": "String"}
+    }
+  },
+  "commonEditDraft": "Edit Draft",
+  "commonGenerateComic": "Generate Komik",
+  "commonGenerating": "Generating...",
+  "commonFailedGenerateDraft": "Gagal membuat draft: {error}",
+  "@commonFailedGenerateDraft": {
+    "placeholders": {
+      "error": {"type": "String"}
+    }
+  },
+  "commonNoPanels": "Tidak ada panel komik. Silakan buat cerita baru.",
+  "commonFailedLoadPanels": "Gagal memuat panel: {error}",
+  "@commonFailedLoadPanels": {
+    "placeholders": {
+      "error": {"type": "String"}
+    }
+  },
+  "commonRefresh": "Refresh",
+  "commonBackToEditDraft": "Kembali ke Edit Draft",
+  "commonDialog": "Dialog",
+  "commonNarration": "Narasi",
+  "commonDescription": "Deskripsi",
+  "commonTokenInsufficient": "Token tidak mencukupi, silakan Top Up.",
+  "commonVideoQueued": "Video masuk antrian.",
+  "commonVideoPreparing": "Menyiapkan video...",
+  "commonCreatingVideo": "Membuat Video...",
+  "commonVideoFailed": "Gagal bikin video.",
+  "commonWatch": "Tonton ",
+  "commonRead": "Baca ",
+  "commonProfileInfoUpdated": "Informasi profil Anda berhasil diperbarui.",
+  "commonProfileInfo": "Informasi Profil",
+  "commonResetCodeSent": "Kode reset telah dikirim ke email Anda",
+  "commonSendResetCode": "Kirim Kode Reset",
+  "commonVerificationCodeSent": "Kode verifikasi telah dikirim ke email Anda",
+  "commonRegistrationSuccess": "Registrasi berhasil",
+  "commonRegistrationFailed": "Registrasi gagal: {error}",
+  "@commonRegistrationFailed": {
+    "placeholders": {
+      "error": {"type": "String"}
+    }
+  },
+  "commonRegistrationSuccessLoginPending": "Registrasi berhasil, silakan login.",
+  "commonPermissionDenied": "Izin Ditolak",
+  "commonMicrophonePermission": "Silahkan izinkan mikrofon secara manual di pengaturan",
+  "commonSettings": "Pengaturan",
+  "commonDraftStatusLoading": "Gagal memuat status komik: {error}",
+  "@commonDraftStatusLoading": {
+    "placeholders": {
+      "error": {"type": "String"}
+    }
+  },
+  "commonTheme": "Tema",
+  "commonSortBy": "Urutkan Berdasarkan",
+  "commonClear": "Bersihkan",
+  "commonApply": "Terapkan",
+  "commonDownloading": "Mengunduh...",
+  "commonDownloadComplete": "Unduhan berhasil",
+  "commonDownloadFailed": "Gagal mengunduh: {error}",
+  "@commonDownloadFailed": {
+    "placeholders": {
+      "error": {"type": "String"}
+    }
+  },
+  "commonPaymentTokenFailed": "Gagal memproses pembayaran Token.",
+  "commonExportComic": "Export Komik",
+  "commonSelectFormat": "Pilih Format",
+  "commonPublish": "Publikasi",
+  "commonDeleteDraft": "Hapus Draft?",
+  "commonDeleteDraftContent": "Draft yang dihapus tidak dapat dikembalikan. Lanjutkan?",
+  "commonBackgroundSaved": "Latar belakang berhasil disimpan",
+  "commonBackgroundSaveFailed": "Gagal menyimpan latar belakang: {error}",
+  "@commonBackgroundSaveFailed": {
+    "placeholders": {
+      "error": {"type": "String"}
+    }
+  },
+  "commonSaveBackground": "Simpan Latar Belakang",
+  "commonSelectBackgrounds": "Latar Belakang (pilih beberapa)",
+  "commonEditDialog": "Ubah Dialog",
+  "commonTypeDialogHere": "Ketik atau ceritakan dialog disini",
+  "commonApplyChanges": "Terapkan",
+  "commonMusic": "Musik",
+  "commonCharacterSaved": "Karakter berhasil disimpan",
+  "commonCharacterSaveFailed": "Gagal menyimpan karakter: {error}",
+  "@commonCharacterSaveFailed": {
+    "placeholders": {
+      "error": {"type": "String"}
+    }
+  },
+  "commonCharacter": "Karakter",
+  "commonStoryIdeaMinLength": "Ide cerita harus minimal 10 karakter",
+  "commonComicGenerateFailed": "Gagal membuat komik: {error}",
+  "@commonComicGenerateFailed": {
+    "placeholders": {
+      "error": {"type": "String"}
+    }
+  },
+  "commonComicNotFound": "Komik tidak ditemukan",
+  "commonShareComic": "Bagikan komik",
+  "commonNoComics": "Belum ada komik",
+  "commonFailedLoadComics": "Gagal memuat komik",
+  "commonNetwork": "Jaringan Anda",
+  "commonNoFollowers": "Belum ada pengikut",
+  "commonNotFollowing": "Belum mengikuti siapapun",
+  "commonStopFollowing": "Berhenti Mengikuti",
+  "commonStopFollowingConfirm": "Berhenti mengikuti pengguna ini?",
+  "@commonStopFollowingConfirm": {
+    "placeholders": {
+      "name": {"type": "String"}
+    }
+  },
+  "commonFollowMe": "Ikuti Saya",
+  "commonUser": "Pengguna",
+  "commonFailedLoadData": "Gagal memuat data: {error}",
+  "@commonFailedLoadData": {
+    "placeholders": {
+      "error": {"type": "String"}
+    }
+  },
+  "commonPerformance": "Peforma",
+  "commonOneYear": "1 Tahun",
+  "commonOneMonth": "1 Bulan",
+  "commonOneWeek": "1 Minggu",
+  "commonWithdrawal": "Penarikan",
+  "commonTransferBank": "Transfer Bank",
+  "commonEWallet": "E-Wallet",
+  "commonWithdrawalToken": "Penarikan Token",
+  "commonConfirmWithdrawal": "Konfirmasi Penarikan",
+  "commonWithdrawalSuccess": "Berhasil!",
+  "commonWithdrawalFailed": "Gagal melakukan penarikan: {error}",
+  "@commonWithdrawalFailed": {
+    "placeholders": {
+      "error": {"type": "String"}
+    }
+  },
+  "commonTopUpToken": "Top Up Token",
+  "commonSelectPackage": "Pilih Paket Langganan :",
+  "commonSynopsis": "Sinopsis",
+  "commonComments": "Komentar",
+  "commonContinue": "Lanjut",
+  "commonFinish": "Selesai",
+  "commonSkip": "Lewati",
+  "commonSavingPreferences": "Menyimpan preferensi...",
+  "commonOrderSent": "Order berhasil dikirim!",
+  "commonOrderFailed": "Gagal mengirim order: {error}",
+  "@commonOrderFailed": {
+    "placeholders": {
+      "error": {"type": "String"}
+    }
+  },
+  "commonRequestOrder": "Kirim Request",
+  "commonNotifications": "Notifikasi",
+  "commonTopUp": "Top Up",
+  "commonDataNotFound": "Data tidak ditemukan",
+  "commonNoTransactionHistory": "Belum ada riwayat transaksi",
+  "commonVideoNotAvailable": "Video tidak tersedia untuk komik ini",
+  "commonStoragePermissionNeeded": "Izin penyimpanan diperlukan untuk menyimpan.",
+  "commonVideoGenerationStarted": "Video generation started! You will be notified when ready.",
+  "commonFailedStartVideoGeneration": "Gagal memulai pembuatan video: {error}",
+  "@commonFailedStartVideoGeneration": {
+    "placeholders": {
+      "error": {"type": "String"}
+    }
+  },
+  "commonNoPanelsToDownload": "Tidak ada gambar untuk diunduh.",
+  "commonSystemError": "Terjadi kesalahan sistem: {error}",
+  "@commonSystemError": {
+    "placeholders": {
+      "error": {"type": "String"}
+    }
+  },
+  "commonComicPublished": "Komik dipublikasikan",
+  "commonComicSetPrivate": "Komik diprivate",
+  "commonChangeStatusFailed": "Gagal mengubah status: {error}",
+  "@commonChangeStatusFailed": {
+    "placeholders": {
+      "error": {"type": "String"}
+    }
+  },
+  "commonImageNotGenerated": "Gambar belum di-generate",
+  "commonLoadComicStatusFailed": "Gagal memuat status komik: {error}",
+  "@commonLoadComicStatusFailed": {
+    "placeholders": {
+      "error": {"type": "String"}
+    }
+  },
+  "commonReportContent": "Laporkan Konten",
+  "commonReportContentConfirm": "Apakah konten ini mengandung unsur kekerasan, seksual, atau ujaran kebencian?",
+  "commonCancelReport": "Batal",
+  "commonReport": "Laporkan",
+  "commonReportReceived": "Laporan diterima. Kami akan meninjau konten ini dalam 24 jam.",
+  "commonLinkCopied": "Link komik berhasil disalin",
+  "commonFailedOpenApp": "Gagal membuka aplikasi: {error}",
+  "@commonFailedOpenApp": {
+    "placeholders": {
+      "error": {"type": "String"}
+    }
+  },
+  "commonYourNetwork": "Jaringan Anda",
+  "commonDeleteDraftPanel": "Draft yang dihapus tidak dapat dikembalikan. Lanjutkan?",
+  "commonFailedProcessPayment": "Gagal memproses pembayaran Token.",
+  "commonFailedDeleteDraft": "Gagal menghapus draft: {error}",
+  "@commonFailedDeleteDraft": {
+    "placeholders": {
+      "error": {"type": "String"}
+    }
+  },
+  "commonMustLoginFirst": "Anda harus login terlebih dahulu",
+
+  "signupWelcomeTitle": "Bergabunglah dengan MamaStoria! 🎨",
+  "signupWelcomeSubtitle": "Buat akun dan mulai membuat cerita komik Anda sendiri",
+  "signupBenefitUnlimitedComic": "Buat komik tanpa batas",
+  "signupBenefitCommunity": "Bergabung dengan komunitas kreator",
+  "signupBenefitFreeToken": "Dapatkan token gratis untuk memulai",
+  "commonRegistrationSuccessOtpFailed": "Registrasi berhasil, tapi gagal mengirim OTP: {error}",
+  "@commonRegistrationSuccessOtpFailed": {
+    "placeholders": {
+      "error": {"type": "String"}
+    }
+  },
+  "commonRegistrationFailedWithMessage": "Registrasi gagal: {error}",
+  "@commonRegistrationFailedWithMessage": {
+    "placeholders": {
+      "error": {"type": "String"}
+    }
+  },
+  "formFullNameRequired": "Nama lengkap wajib diisi",
+  "formFullNameMinLength": "Nama minimal 3 karakter",
+  "formFullNameMaxLength": "Nama maksimal 50 karakter",
+  "formFullNameInvalid": "Nama hanya boleh mengandung huruf dan spasi",
+  "formEmailRequired": "Email wajib diisi",
+  "formEmailInvalid": "Format email tidak valid",
+  "formEmailMaxLength": "Email maksimal 100 karakter",
+  "formPasswordRequired": "Kata sandi wajib diisi",
+  "formPasswordMinLength": "Kata sandi minimal 8 karakter",
+  "formPasswordMaxLength": "Kata sandi maksimal 50 karakter",
+  "formPasswordRequiresLetter": "Kata sandi harus mengandung minimal 1 huruf",
+  "formPasswordRequiresNumber": "Kata sandi harus mengandung minimal 1 angka",
+  "formPasswordConfirmationRequired": "Konfirmasi kata sandi wajib diisi",
+  "formPasswordConfirmationMinLength": "Konfirmasi kata sandi minimal 8 karakter",
+  "formPasswordConfirmationMaxLength": "Konfirmasi kata sandi maksimal 50 karakter",
+  "formPhoneNumberRequired": "Nomor telepon wajib diisi",
+  "formPhoneNumberMinLength": "Nomor telepon minimal 10 digit",
+  "formPhoneNumberMaxLength": "Nomor telepon maksimal 15 digit",
+  "formPhoneNumberInvalid": "Format nomor telepon tidak valid. Gunakan format 08xxx atau 628xxx",
+  "formReferralCodeMinLength": "Kode referral minimal 4 karakter",
+  "formReferralCodeMaxLength": "Kode referral maksimal 20 karakter",
+  "formReferralCodeInvalid": "Kode referral hanya boleh mengandung huruf dan angka",
+  "hintEmailExample": "Contoh: nama@email.com",
+  "hintPhoneExample": "Contoh: 08123456789 atau 628123456789",
+  "errorTipTitle": "Tips:",
+  "errorLoginInvalidTitle": "Nomor telepon atau kata sandi yang Anda masukkan salah.",
+  "errorLoginTip1": "Pastikan nomor telepon dimulai dengan 08 atau 628",
+  "errorLoginTip2": "Periksa kembali kata sandi Anda",
+  "errorLoginTip3": "Gunakan \"Lupa Kata Sandi?\" jika Anda lupa",
+  "errorNetworkTitle": "Koneksi internet bermasalah.",
+  "errorNetworkTip1": "Periksa koneksi internet Anda",
+  "errorNetworkTip2": "Coba lagi dalam beberapa saat",
+  "errorServerMessage": "Server sedang mengalami gangguan.\n\nMohon tunggu beberapa saat dan coba lagi.",
+  "errorConnectionTimeout": "Koneksi timeout.\n\nServer membutuhkan waktu terlalu lama untuk merespons.\nSilakan coba lagi.",
+  "errorLoginGeneric": "Login gagal.\n\nTerjadi kesalahan yang tidak terduga.\nSilakan coba lagi atau hubungi tim support jika masalah berlanjut.\n\nDetail: {error}",
+  "@errorLoginGeneric": {
+    "placeholders": {
+      "error": {"type": "String"}
+    }
+  },
+  "errorCannotConnectServer": "Tidak dapat terhubung ke server.\n\nSilakan:\n• Periksa koneksi internet Anda\n• Pastikan Anda terhubung ke WiFi atau data seluler\n• Coba lagi dalam beberapa saat",
+  "hintStoryIdea": "Contoh: Seorang ibu dan anaknya menemukan rahasia kecil di dapur setiap malam...",
+  "hintStoryIdeaTip": "💡 Tidak perlu panjang, AI akan mengembangkannya",
+  "commonSelectStyle": "Pilih gaya komik",
+  "commonSelectGenre": "Nuansa cerita",
+  "commonCreateComicNow": "Buat Komik Sekarang",
+  "commonTitle": "Judul",
+  "hintComicTitle": "Contoh: Petualangan di hutan ajaib",
+  "hintComicDescription": "Cerita singkat untuk komikmu",
+  "generateComicAppBarTitle": "Ceritakan Kisahmu Untuk Dunia",
+  "sectionDraftProcessing": "Draft dalam Proses",
+  "sectionImageProcessing": "Gambar dalam Proses",
+  "sectionVideoProcessing": "Video dalam Proses",
+  "sectionPublishedComics": "Komik Publish",
+  "sectionPrivateComics": "Komik Pribadi",
+  "buttonNewComic": "Komik Baru",
+  "buttonNewComicDesc": "Tuangkan idemu menjadi cerita bergambar sekarang!",
+  "dialogDeleteDraftTitle": "Hapus Draft?",
+  "dialogDeleteDraftContent": "Draft yang dihapus tidak dapat dikembalikan. Lanjutkan?",
+  "commonDelete": "Hapus",
+  "commonCancel": "Batal",
+  "onboardingEarnTitle": "💰 Raih Cuan Tanpa Batas!",
+  "onboardingEarnSubtitle": "Dapatkan penghasilan tambahan dengan cara mudah",
+  "onboardingInviteFriends": "🤝 Ajak Teman Daftar & Top Up",
+  "onboardingInviteCommission": "Komisi 10 Token",
+  "onboardingReadDownloadPrint": "⭐ Baca, Unduh, Cetak",
+  "onboardingReadCommission": "Komisi 0.25 Token per Baca",
+  "onboardingTrendingContent": "🚀 Konten Masuk Trending",
+  "onboardingTrendingBonus": "Bonus 5–50 Token",
+  "onboardingDailyMissions": "🎯 Misi Harian Kreator",
+  "onboardingMissionBonus": "Bonus 1–5 Token per Misi",
+  "onboardingFastWithdrawal": "🏦 Penarikan Dana Cepat",
+  "onboardingMinWithdrawal": "Minimal 100 Token",
+  "commonContinue": "Lanjut",
+  "commonSkip": "Lewati",
+  "onboardingTokenPackagesTitle": "🎯 Paket Token Tersedia",
+  "onboardingTokenPackagesSubtitle": "Pilih paket token untuk mulai berkarya",
+  "onboardingPackageBeginner": "Cocok untuk pemula",
+  "onboardingPackageBestSeller": "Paling laris",
+  "onboardingPackageSave": "Hemat banyak",
+  "onboardingPackageProfessional": "Profesional",
+  "onboardingStartNow": "Mulai Sekarang",
+  "onboardingTokenInfo": "Token dapat dibeli melalui menu Top Up setelah registrasi",
+  "onboardingPopular": "POPULER",
+  "onboardingTokenUsageTitle": "📊 Ketentuan Penggunaan Token",
+  "onboardingTokenUsageSubtitle": "Biaya token untuk setiap aktivitas",
+  "onboardingCreateComic": "Buat Komik",
+  "onboardingReadWatch": "Baca/Tonton Komik",
+  "onboardingCreateVideo": "Buat Video",
+  "onboardingDownloadPdf": "Unduh PDF",
+  "onboardingDownloadMp4": "Unduh MP4",
+  "onboardingPrintHd": "Cetak HD",
+  "onboardingRemoveWatermark": "Logo Sponsor",
+  "onboardingPrintSouvenir": "Cetak Suvenir",
+  "onboardingAutoDeduct": "Token otomatis terpotong saat menggunakan fitur.",
+  "commonSavingPreferences": "Menyimpan preferensi...",
+  "commonError": "Error: ",
+  "tourCreateComicTitle": "Buat Komik",
+  "tourCreateComicDesc": "Jadilah kreator cerita! Klik di sini untuk mulai membuat komikmu sendiri dengan bantuan AI yang canggih dan mudah digunakan.",
+  "tourTopUpTitle": "Top Up",
+  "tourTopUpDesc": "Dapatkan Koin MamaStoria untuk mengakses fitur premium, membuat komik tanpa batas, dan mendukung kreator favoritmu.",
+  "tourNotificationTitle": "Notifikasi",
+  "tourNotificationDesc": "Dapatkan info terbaru soal komik, komentar, dan info penting lainnya biar nggak ketinggalan.",
+  "tourProfileTitle": "Profil",
+  "tourProfileDesc": "Kelola akunmu, lihat riwayat transaksi, dan cek koleksi komikmu di sini.",
+  "tourReadyToCreateTitle": "Siap Berkreasi?",
+  "tourReadyToCreateDesc": "Kamu sudah menyelesaikan tur. Sekarang saatnya tuangkan imajinasimu menjadi karya komik yang luar biasa!",
+  
+  "searchPlaceholderCreator": "Cari kreator favoritmu",
+  "buttonSearch": "Cari",
+  "filterTitle": "Filter",
+  "filterTheme": "Tema",
+  "filterSortBy": "Urutkan Berdasarkan",
+  "filterClear": "Bersihkan",
+  "filterApply": "Terapkan",
+
+  "walletCurrentBalance": "Saldo Token Saat Ini",
+  "topUpSelectPackage": "Pilih paket jumlah token yang ingin dibeli.",
+  "topUpBestSeller": "BEST SELLER",
+  "topUpBuyNow": "Beli Sekarang",
+  "topUpSelectPackageBtn": "Pilih Paket",
+  "commonLoading": "Memuat...",
+  "commonProcessing": "Menyiapkan...",
+  "paymentSuccessTitle": "Pembayaran Berhasil!",
+  "paymentSuccessMessage": "Yeay! Kamu baru saja menambah {amount} token ke akunmu.",
+  "paymentTotalBalanceNow": "Total Saldo Sekarang",
+  "paymentStartCreating": "Mulai Berkreasi",
+  "paymentFailed": "Gagal melakukan penarikan: {error}",
+  "paymentConfirmWithdrawal": "Konfirmasi Penarikan",
+
+  "comicRead": "Baca",
+  "comicWatch": "Tonton",
+  "comicCreateVideo": "Buat Video",
+  "comicPreparingVideo": "Menyiapkan Video...",
+  "comicVideoQueued": "Video masuk antrian.",
+  "comicVideoFailed": "Gagal bikin video.",
+  "comicService": "Layanan",
+  "comicYourComic": "Komik Mu",
+  "comicShareTitle": "Bagikan komik",
+  "comicLinkCopied": "Link komik berhasil disalin",
+  "comicReportContent": "Laporkan Konten",
+  "comicReportBody": "Apakah konten ini mengandung unsur kekerasan, seksual, atau ujaran kebencian?",
+  "comicReportSuccess": "Laporan diterima. Kami akan meninjau konten ini dalam 24 jam.",
+  "comicSimilar": "Komik Serupa",
+  "comicCommentsTitle": "{count} Komentar",
+  "comicShareText": "Baca komik {title} di Mama Storia! {url}\n\nDownload sekarang!",
+
+  "commissionTitle": "Komisi",
+  "commissionAvailable": "Komisi Tersedia (Token)",
+  "commissionFormula": "Komisi = 0.25 × tarif layanan",
+  "commissionWithdraw": "Cairkan",
+  "commissionHistory": "Riwayat Komisi",
+  "commissionEmpty": "Belum ada data komisi",
+  "commissionTotalLabel": "Total",
+  "commissionDateLabel": "Tanggal",
+  "commissionTokenLabel": "token",
+  "commissionLoadError": "Gagal memuat data komisi",
+  "commissionErrorSubtitle": "Terjadi kesalahan saat mengambil data. Silakan coba lagi.",
+  "commissionFromReadingTitle": "Komisi dari pembacaan komik: {title}",
+  "commissionComicReadDetail": "Komik mu: {title} dibaca/ditonton. Yeay dapat {token} token",
+  "commissionGeneralReadDetail": "Ada yang menonton/membaca komik mu, kamu mendapat komisi {token} token",
+  "withdrawTitle": "Penarikan Token",
+  "withdrawForm": "Formulir Penarikan Dana",
+  "withdrawFormSubtitle": "Pastikan data diisi dengan benar",
+  "withdrawAmount": "Jumlah Token yang Ditarik",
+  "withdrawAmountHint": "Minimal {min} token (≈ {rupiah})",
+  "withdrawMethod": "Metode Penarikan",
+  "withdrawBank": "Transfer Bank",
+  "withdrawEWallet": "E-Wallet",
+  "withdrawBankName": "Nama Bank",
+  "withdrawAccountName": "Nama Pemilik Rekening",
+  "withdrawAccountNumber": "Nomor Rekening",
+  "withdrawEWalletProvider": "Penyedia E-Wallet",
+  "withdrawEWalletAccountName": "Nama Akun E-Wallet",
+  "withdrawEWalletNumber": "Nomor E-Wallet",
+  "withdrawEmail": "Email Aktif",
+  "withdrawWhatsApp": "Nomor WhatsApp",
+  "withdrawNote": "Catatan Tambahan (opsional)",
+  "withdrawAgreement": "Saya menyatakan data yang saya isi benar dan dapat dipertanggungjawabkan",
+  "withdrawSendRequest": "Kirim Permohonan Penarikan",
+  "withdrawSuccessTitle": "Berhasil!",
+  "withdrawSuccessMessage": "Permohonan penarikan Anda telah dikirim.\nSilahkan tunggu konfirmasi dari tim admin.",
+  "withdrawSelectBank": "Pilih Bank",
+  "withdrawSelectEWallet": "Pilih E-Wallet",
+  "withdrawHintName": "Sesuai rekening",
+  "withdrawHintNumber": "Contoh: 0123456789",
+  "withdrawHintPhone": "Contoh: 08xxxxxxxxxx",
+  "withdrawHintEmail": "email@example.com",
+  "withdrawDataUsageWarning": "Data ini digunakan untuk verifikasi & konfirmasi penarikan.",
+
+  "referralTitle": "Referral",
+  "referralCodeTitle": "Kode Referral Anda",
+  "referralCodeCopied": "Kode berhasil disalin",
+  "referralInvite": "Ajak teman dan masukan kode refral kamu saat mereka daftar. Dapatkan 10 Token",
+  "referralEarningTitle": "💰 Raih Cuan Tanpa Batas",
+  "referralFriendsList": "Daftar Teman",
+  "referralNoFriends": "Belum ada teman yang bergabung",
+
+  "transactionTitle": "Riwayat Transaksi",
+  "transactionTotalHistory": "Total Riwayat",
+  "transactionTokenIn": "Token Masuk",
+  "transactionTokenOut": "Token Keluar",
+  "transactionEmpty": "Belum ada riwayat transaksi",
+  "transactionDate": "Tanggal",
+  "transactionType": "Tipe",
+  "commonOkReady": "Ok, siap",
+  "commonDone": "Selesai",
+  "dateFilterLabel": "Filter Tanggal",
+  "withdrawNoteHint": "Tulis catatan tambahan jika ada...",
+  "referralInviteFriendsAction": "Ajak teman register & Top Up",
+  "referralCommissionReward": "Komisi 10 token",
+  "referralLoadError": "Gagal memuat daftar referral",
+
+  "genreFamilyFiction": "Fiksi Keluarga",
+  "genreSliceOfLife": "Slice of Life",
+  "genreComedy": "Komedi",
+  "genreAdventure": "Petualangan",
+  "genreFable": "Fabel",
+  "genreFantasy": "Fantasi",
+  "genreMystery": "Misteri Ringan",
+  "genreDrama": "Drama Inspiratif",
+  "genreEducation": "Edukasi",
+  "genreHistory": "Sejarah & Legenda",
+  "genreCulinary": "Kuliner",
+  "genreSuperhero": "Superhero",
+
+  "draftLoadError": "Gagal memuat draft",
+  "videoLoadError": "Gagal memuat video",
+  "publishedLoadError": "Gagal memuat komik publish",
+  "draftEmpty": "Tidak ada draft tanpa gambar saat ini",
+  "imageEmpty": "Tidak ada gambar dalam proses saat ini",
+  "videoEmpty": "Tidak ada video dalam proses saat ini",
+  "publishedEmpty": "Tidak ada komik publish saat ini",
+  "privateComicsEmpty": "Belum ada komik pribadi",
+  "insufficientCoinMessage": "Maaf, Koin Anda tidak mencukupi. Anda memerlukan minimal {cost} Koin untuk membuat komik. Silakan top up terlebih dahulu.",
+  "draftDeleteSuccess": "Komik berhasil dihapus",
+  "draftDeleteError": "Gagal menghapus draft: {error}",
+  "comicStatusLoadError": "Gagal memuat status komik: {error}",
+  "statusPreparingScriptLabel": "Menyiapkan naskah",
+  "statusPreparingScriptSubtitle": "AI menulis cerita",
+  "statusWaitingQueueLabel": "Menunggu antrian",
+  "statusWaitingQueueSubtitle": "Segera diproses",
+  "statusScriptReadyLabel": "Script siap",
+  "statusScriptReadySubtitle": "Review naskah",
+  "statusComposingPanelLabel": "Menyusun panel",
+  "statusComposingPanelSubtitle": "Draft disiapkan",
+  "statusProcessFailedLabel": "Proses gagal",
+  "statusProcessFailedSubtitle": "Silakan coba lagi",
+  "statusDraftProcessingLabel": "Proses draft",
+  "statusDraftProcessingSubtitle": "Sedang diproses",
+  "statusIllustrationLabel": "Ilustrasi",
+  "statusIllustrationSubtitle": "AI menggambar panel",
+  "statusRenderingLabel": "Rendering",
+  "statusRenderingSubtitle": "Membuat ilustrasi",
+  "statusWaitingVideoLabel": "Menunggu giliran",
+  "statusWaitingVideoSubtitle": "Video segera dirender",
+  "statusVideoEditingLabel": "Editing video",
+  "statusVideoEditingSubtitle": "Render berjalan",
+  "statusPagesCount": "{count} halaman",
+  "statusPagesCountCheck": "{count} halaman ✓",
+  "statusComicReleased": "Terbit",
+  "statusReadyToRead": "Siap dibaca",
+
+  "categoryEmptyTitle": "Belum ada komik",
+  "categoryEmptySubtitle": "Komik {category} akan segera hadir",
+  "categoryCount": "{count} Komik",
+  "categorySortByPopularity": "Diurutkan dari pembaca terbanyak",
+  "categoryLoadError": "Gagal memuat komik",
+  "commonTryAgain": "Coba Lagi",
+  "commonUntitled": "Tanpa Judul",
+
+  "transactionLoadError": "Gagal memuat riwayat transaksi",
+  "transactionErrorSubtitle": "Terjadi kesalahan saat mengambil data. Silakan coba lagi.",
+  "transactionStatusSuccess": "Berhasil",
+  "getPremiumTitle": "Dapatkan akses Premium MamaStoria",
+  "getPremiumSubtitle": "Berkarya lebih bebas, terbitkan komik, dan dapatkan peluang penghasilan lebih besar.",
+  "topUpSelectPackageTitle": "Pilih Paket Langganan :",
+  "subscriptionBenefitFullAccess": "Akses penuh ke semua fitur",
+  "subscriptionBenefitPriorityRender": "Prioritas antrian untuk komikmu",
+  "subscriptionBenefitNoWatermark": "Hapus watermark dari setiap unduhan",
+  "subscriptionBenefitSupportAuthor": "Dukung kreator favoritmu secara langsung",
+  "subscriptionBenefitIncomeOpportunity": "Buka peluang penghasilan lebih besar",
+  "subscriptionBenefitHighQuality": "Unduh PDF dan Video kualitas tinggi",
+  "transactionStatusPending": "Menunggu",
+  "transactionStatusFailed": "Gagal",
+  "transactionStatusExpired": "Kedaluwarsa",
+  "statusLabelPending": "MENUNGGU",
+  "statusLabelProcessing": "MEMPROSES",
+  "statusLabelGeneratingScript": "MEMBUAT SCRIPT",
+  "statusLabelProcessingIdea": "MEMPROSES IDE",
+  "statusLabelScriptReady": "SCRIPT SIAP",
+  "statusLabelRendering": "RENDERING",
+  "statusLabelCompleted": "SELESAI",
+  "statusLabelFailed": "GAGAL",
+  "statusLabelScriptFailed": "SCRIPT GAGAL",
+  "statusLabelRenderFailed": "RENDER GAGAL",
+  "statusLabelQueued": "ANTRIAN",
+  "statusLabelIdle": "DIAM",
+  "statusLabelPublished": "TERBIT",
+  "statusLabelPartiallyFailed": "GAGAL SEBAGIAN",
+  "statusLabelStoryGenerated": "CERITA DIBUAT",
+  "statusLabelCancelled": "DIBATALKAN",
+  "statusLabelUnknown": "TIDAK DIKETAHUI",
+  "msgAiGeneratingStory": "🤖 AI sedang membuat cerita...",
+  "msgAiGeneratingComic": "🤖 AI sedang membuat komik (gambar)...",
+  "msgDontCloseApp": "Jangan tutup aplikasi, proses berjalan di background",
+  "commonStorySummary": "Ringkasan Cerita",
+  "commonEditStorySummaryDesc": "Edit ringkasan cerita di bawah ini. Ringkasan akan digunakan sebagai sinopsis komik.",
+  "commonStorySummaryHint": "Ringkasan cerita...",
+  "statusProcess": "Status proses",
+  "commonRefresh": "Segarkan",
+  "commonGenerating": "Sedang membuat...",
+  "commonEditDraft": "Ubah Draft",
+  "msgStoryGeneratedSuccess": "Cerita berhasil dibuat!",
+  "msgScriptGenerationFailed": "Gagal membuat script: Topik ceritamu mengandung konten sensitif atau melanggar kebijakan.",
+  "msgNoPanelsYet": "Belum ada panel",
+  "msgPanelsWillAppear": "Panel akan muncul setelah AI selesai membuat script",
+  "msgAiGeneratingStoryWait": "AI sedang membuat ide ceritamu, mohon tunggu sebentar butuh waktu 1-2 menit",
+  "msgComicGeneratingWait": "⏳ Komik sedang dibuat... AI sedang membuat komik (gambar). Tunggu sebentar...",
+  "msgFailedToSave": "Gagal menyimpan perubahan: {error}",
+  "@msgFailedToSave": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "videoGenerationStart": "Memulai pembuatan video...",
+  "statusTextPending": "⏳ Menunggu...",
+  "statusTextProcessing": "⚙️ Memproses...",
+  "statusTextGeneratingScript": "✍️ Membuat script...",
+  "statusTextScriptReady": "✅ Script siap",
+  "statusTextRendering": "🎨 Rendering...",
+  "statusTextDraft": "📝 Draft",
+  "tooltipSelectDraft": "Pilih Draft Outstanding",
+  "commonComicNumber": "Komik #{number}",
+  "@commonComicNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "videoGenerationSuccess": "Pembuatan video dimulai! Anda akan diberitahu jika sudah selesai.",
+  "videoGenerationFailed": "Gagal memulai pembuatan video: {error}",
+  "panelEmpty": "Belum ada panel komik.",
+  "panelLoadError": "Gagal memuat panel: {error}",
+
+  "commonInsufficientToken": "Token tidak mencukupi, silakan Top Up.",
+  "commonProcessFailed": "Gagal memproses: {error}",
+  "comicPublished": "Komik dipublikasikan",
+  "comicPrivated": "Komik diprivate",
+  "statusChangeFailed": "Gagal mengubah status: {error}",
+  "watchButtonLabel": "Tonton ",
+  "videoProcessingMessage": "Video sedang diproses... Kamu bisa menonton setelah selesai.",
+  "imageNotGenerated": "Gambar belum di-generate",
+  "backToEditDraft": "Kembali ke Edit Draft",
+  "actionPublish": "Publish",
+  "commonPanelNumber": "Panel {number}",
+  "@commonPanelNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "commonPageNumber": "Halaman {number}",
+  "@commonPageNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "commonDialogLabel": "Dialog",
+  "commonCharacterLabel": "Karakter",
+  "sortPageCount": "Jumlah Halaman",
+  "sortPopularity": "Popularitas",
+  "sortReviews": "Ulasan",
+  "sortNewest": "Terbaru",
+  "sortOldest": "Terlama",
+
+  "editProfileTitle": "Edit Profil",
+  "imagePickerError": "Maaf, terjadi kesalahan saat memilih gambar. Silakan coba lagi.",
+  "profilePhotoUpdated": "Foto profil berhasil diperbarui!",
+  "imageUploadError": "Gagal mengunggah gambar. Pastikan koneksi internet Anda stabil dan coba lagi.",
+  "profileInfoUpdated": "Informasi profil Anda berhasil diperbarui.",
+  "profileInfoTitle": "Informasi Profil",
+  "commonFullName": "Nama Lengkap",
+  "commonEnterFullName": "Masukkan Nama Lengkap",
+  "commonEmail": "Email",
+  "commonEnterEmail": "Masukkan Email",
+  "commonPhoneNumber": "Nomor Telepon",
+  "commonSave": "Simpan",
+
+  "publicComicShareTitle": "Bagikan komik",
+  "publicComicShareText": "Baca komik {title} di Mama Storia! {url}\n\nDownload sekarang!",
+  "publicComicLinkCopied": "Link komik berhasil disalin",
+  "publicComicOpenAppError": "Gagal membuka aplikasi: {error}",
+  "publicComicCommentsTitle": "Komentar",
+  "publicComicLoginPrompt": "Login untuk melihat dan menambahkan komentar",
+  "publicComicLogin": "Login",
+  "publicComicSimilarTitle": "Komik Serupa",
+  "publicComicDownloadApp": "Download App",
+  "publicComicOpenApp": "Buka Aplikasi",
+  "shareWhatsApp": "WhatsApp",
+  "shareFacebook": "Facebook",
+  "shareX": "X",
+  "shareInstagram": "Instagram",
+  "shareTelegram": "Telegram",
+  "shareLine": "LINE",
+  "shareTikTok": "TikTok",
+  "shareEmail": "Email",
+  "shareCopyLink": "Copy Link",
+  "shareOthers": "Lainnya",
+
+  "comicShareTitle": "Bagikan komik",
+  "comicShareText": "Baca komik {title} di Mama Storia! {url}\n\nDownload sekarang!",
+  "comicLinkCopied": "Link komik berhasil disalin",
+  "comicReportContent": "Laporkan Konten",
+  "comicReportBody": "Apakah Anda yakin ingin melaporkan komik ini? Tim kami akan meninjaunya.",
+  "comicReportSuccess": "Laporan berhasil dikirim. Terima kasih!",
+  "comicCommentsTitle": "Komentar ({count})",
+  "comicSimilar": "Komik Serupa",
+  "comicCancel": "Batal",
+
+  "notificationTitle": "Notifikasi",
+  "notificationMarkAllRead": "Baca Semua",
+  "notificationEmpty": "Belum Ada Notifikasi",
+  "notificationEmptySubtitle": "Saat ini belum ada aktivitas terbaru. Mulailah berinteraksi dengan membuat komik atau membaca karya kreator lain!",
+
+  "editDraftTitle": "Ubah Draft #{id}",
+  "editDraftRefresh": "Segarkan",
+  "editDraftSummary": "Ringkasan",
+  "editDraftPanels": "Panel",
+  "editDraftStatusLabel": "Status proses: {status}",
+  "editDraftAiCreating": "🤖 AI sedang membuat cerita...",
+  "editDraftAiGenerating": "🤖 AI sedang membuat komik (gambar)...",
+  "editDraftDontClose": "Jangan tutup aplikasi, proses berjalan di background",
+  "editDraftSummaryTitle": "Ringkasan Cerita",
+  "editDraftSummarySubtitle": "Edit ringkasan cerita di bawah ini. Ringkasan akan digunakan sebagai sinopsis komik.",
+  "editDraftSummaryHint": "Ringkasan cerita...",
+  "editDraftNoPanels": "Belum ada panel",
+  "editDraftPanelsWillAppear": "Panel akan muncul setelah AI selesai membuat script",
+  "editDraftGenerating": "Sedang membuat...",
+  "editDraftGenerateComic": "Buat Komik",
+  "editDraftSelectOutstanding": "Pilih Draft Outstanding",
+  "editDraftComicNumber": "Komik #{id}",
+  "editDraftLoadingMessage": "AI sedang membuat ide ceritamu, mohon tunggu sebentar butuh waktu 1-2 menit",
+  "editDraftScriptFailed": "Gagal membuat script: Topik ceritamu mengandung konten sensitif atau melanggar kebijakan.",
+  "editDraftStoryCreated": "Cerita berhasil dibuat!",
+  "editDraftComicCreating": "⏳ Komik sedang dibuat... AI sedang membuat komik (gambar). Tunggu sebentar...",
+  "editDraftSaveFailed": "Gagal menyimpan perubahan: {error}",
+  "editDraftPanelLoadFailed": "Gagal memuat panels: {error}",
+  "editDraftTryAgain": "Coba Lagi",
+
+  "comicDetailTitle": "Judul",
+  "comicDetailSynopsis": "Sinopsis",
+  "comicDetailGenre": "Genre",
+  "comicDetailRelease": "Rilis",
+  "comicDetailCreator": "Pembuat",
+  "comicDetailSeeMore": "Lihat lebih banyak",
+  "comicDetailSeeLess": "Lihat lebih sedikit",
+  "comicDetailAddComment": "Tambahkan Komentar...",
+  "comicDetailNoComments": "Belum ada komentar untuk komik ini",
+
+  "creditUsageTitle": "Penggunaan Token",
+  "creditUsageSubtitle": "Berikut adalah daftar penggunaan Token untuk referensi dan pemilihan fitur yang bisa kamu pilih:",
+  "creditCurrentBalance": "Kredit Saat Ini",
+  "creditTopUp": "Top Up",
+  "creditReadWatch": "Membaca/Memutar komik",
+  "creditDownloadPdf": "Download PDF komik",
+  "creditDownloadMp4": "Download MP4 komik",
+  "creditRemoveWatermark": "Logo Sponsor (15 Token)",
+  "creditPrintHd": "Print HD komik",
+  "creditPrintSouvenir": "Print souvenir komik",
+  "creditBadgeActive": "Active",
+  "creditInsufficientTopUp": "Token tidak mencukupi, silakan Top Up.",
+  "creditComicNotFound": "Data komik tidak ditemukan.",
+  "creditVideoNotAvailable": "Video tidak tersedia untuk komik ini.",
+  "creditStoragePermissionRequired": "Izin penyimpanan diperlukan untuk menyimpan {type}.",
+  "creditDownloadSuccess": "Download berhasil! File tersimpan di folder Download",
+  "creditProcessingError": "Gagal memproses: {error}",
+  "creditSessionExpired": "Sesi anda telah berakhir. Silakan login kembali.",
+  "creditWatermarkRemoved": "Watermark berhasil dihapus!",
+  "creditPanelDataFailed": "Gagal mengambil data panel komik.",
+  "creditNoImagesToDownload": "Tidak ada gambar untuk diunduh.",
+  "creditDownloadingVideo": "Mengunduh video melalui server...",
+  "creditDownloadingProgress": "Mengunduh: {percent}%",
+  "creditProcessingTransaction": "Memproses transaksi...",
+  "creditStartingPdfGeneration": "Memulai penyusunan PDF...",
+  "creditProcessing": "Memproses...",
+  "creditSystemError": "Terjadi kesalahan sistem: {error}",
+
+  "notifCommentTitle": "{userName} mengomentari comic {comicTitle}",
+  "notifLikeFirstTitle": "Pecah telor, ada yang menyukai comic mu",
+  "notifLikeFirstMessage": "Hebat, {comicTitle} disukai 1 orang",
+  "notifLikeMilestoneTitle": "Keren, comic {comicTitle} banyak penggemarnya",
+  "notifLikeMilestoneMessage": "Hebat, {comicTitle} di sukai {count} orang",
+  "notifShareTitle": "Keren, ada yang membagikan comic mu",
+  "notifShareMessage": "{userName} membagikan comic {comicTitle}",
+  "notifCommissionTitle": "Komisi Masuk",
+  "notifCommissionDownloadMessage": "Seseorang mendownload video komikmu. Yeay dapat komisi!",
+  "notifCommissionPrintMessage": "Seseorang mencetak komik HD dari karyamu. Selamat!",
+  "notifCommissionReadMessage": "Seseorang membaca/memutar komikmu (via Layanan). Yeay!",
+  "notifCommissionDownloadPdfMessage": "Seseorang mendownload PDF komikmu. Hore!",
+  "notifTopupSuccessTitle": "Topup Berhasil! 🎉",
+  "notifTopupSuccessMessage": "Pembelian Basic sebesar {credits} credits berhasil.",
+  "notifComicFinishedTitle": "Komik Selesai",
+  "notifComicFinishedMessage": "Komik '{comicTitle}' sudah selesai, yuk lihat komik buatanmu!",
+  "notifRequestComicTitle": "ada yang request komik '{comicTitle}'",
+  "notifRequestComicMessage": "Judul: {comicTitle}\nNama: {userName}\nNo Tlp: {phone}\nAlamat: {address}\nCatatan: {note}",
+  "notifSouvenirTitle": "Yeay dapat {token} token",
+  "notifSouvenirMessage": "Seseorang memesan komik sovenir dari ceritamu 🎁",
+  "notifWithdrawalTitle": "Pengajuan Pencairan Token",
+  "notifWithdrawalMessage": "Pengajuan pencairan token anda sebesar {token} token ({rupiah}) sedang diproses.",
+  "notifFriendJoinedTitle": "Teman Bergabung",
+  "notifFriendJoinedMessage": "Teman Anda {userName} berhasil bergabung menggunakan kode referral Anda!",
+  "notifReadCommissionMessage": "Yeay! Kamu dapat {token} token karena komikmu {comicTitle} dibaca/ditonton.",
+  "notifWithdrawalProcessingMessage": "Pengajuan pencairan token sedang dalam proses dan akan diproses kurang lebih 24 jam. Jika ada kendala jangan ragu hubungi team support kami.",
+  "notifTopupSuccessAltTitle": "Top Up berhasil, lanjut buat kariya terbaikmu",
+  "notifTopupSuccessAltMessage": "Hore, kamu berhasil Top Up {token} token, selanjutnya kamu bisa berkariya sepuasmu",
+  "loadingHdMessage1": "Sedang dalam proses, tunggu 10-15 menit untuk membuat hasil gambar lebih halus...",
+  "loadingHdMessage2": "Sedang dalam proses, jika anda keluar token tetap hangus dan akan gagal cetak pdf HD..",
+  "loadingHdMessage3": "Kami sedang meningkatkan resolusi gambar agar hasil cetak maksimal...",
+  "loadingHdMessage4": "Mohon bersabar, kualitas HD membutuhkan waktu pemrosesan ekstra...",
+  "loadingHdMessage5": "Proses ini memastikan setiap detail komik terlihat tajam saat dicetak...",
+  "loadingHdMessage6": "Sedikit lagi! Kami sedang menata halaman dan mengompresi dokumen...",
+  "loadingHdMessage7": "Terima kasih telah menunggu, menyusun banyak gambar kualitas tinggi memang membutuhkan waktu...",
+  "loadingHdMessage8": "Jangan tutup aplikasi ya, PDF sedang dirakit agar siap dibaca offline...",
+  "loadingHdMessage9": "Hampir selesai! Sedang menyiapkan dialog penyimpanan untuk anda...",
+  "loadingStandardMessage1": "Sedang dalam proses, tunggu 2-3 menit...",
+  "loadingStandardMessage2": "Mohon bersabar, sedang mengunduh gambar...",
+  "loadingStandardMessage3": "Sedang menyusun halaman PDF...",
+  "loadingStandardMessage4": "Terima kasih telah menunggu...",
+  "loadingStandardMessage5": "Hampir selesai! Sedang menyiapkan dokumen...",
+  "@notifCommentTitle": {
+    "placeholders": {
+      "userName": { "type": "String" },
+      "comicTitle": { "type": "String" }
+    }
+  },
+  "@notifLikeFirstMessage": {
+    "placeholders": {
+      "comicTitle": { "type": "String" }
+    }
+  },
+  "@notifLikeMilestoneMessage": {
+    "placeholders": {
+      "comicTitle": { "type": "String" },
+      "count": { "type": "int" }
+    }
+  },
+  "@notifShareMessage": {
+    "placeholders": {
+      "userName": { "type": "String" },
+      "comicTitle": { "type": "String" }
+    }
+  },
+  "@notifTopupSuccessMessage": {
+    "placeholders": {
+      "credits": { "type": "String" }
+    }
+  },
+  "@notifComicFinishedMessage": {
+    "placeholders": {
+      "comicTitle": { "type": "String" }
+    }
+  },
+  "@notifRequestComicTitle": {
+    "placeholders": {
+      "comicTitle": { "type": "String" }
+    }
+  },
+  "@notifRequestComicMessage": {
+    "placeholders": {
+      "comicTitle": { "type": "String" },
+      "userName": { "type": "String" },
+      "phone": { "type": "String" },
+      "address": { "type": "String" },
+      "note": { "type": "String" }
+    }
+  },
+  "@notifSouvenirTitle": {
+    "placeholders": {
+      "token": { "type": "String" }
+    }
+  },
+  "@notifWithdrawalMessage": {
+    "placeholders": {
+      "token": { "type": "String" },
+      "rupiah": { "type": "String" }
+    }
+  },
+  "@notifFriendJoinedMessage": {
+    "placeholders": {
+      "userName": { "type": "String" }
+    }
+  },
+  "@notifReadCommissionMessage": {
+    "placeholders": {
+      "token": { "type": "String" },
+      "comicTitle": { "type": "String" }
+    }
+  },
+  "@notifTopupSuccessAltMessage": {
+    "placeholders": {
+      "token": { "type": "String" }
+    }
+  }
+,
+  "storyContentWarning": "Pastikan cerita Anda tidak mengandung unsur Seksual, Kekerasan Ekstrim, atau Ujaran Kebencian. AI akan otomatis menolak ceritamu.",
+  "profilePremiumActive": "Premium Aktif",
+  "profilePremiumInactive": "Premium Tidak Aktif",
+  "profileWatermarkRemovalsLeft": "penghapusan watermark tersisa",
+  "profileNoWatermarkRemovals": "Tidak ada penghapusan watermark yang tersisa",
+  "profileUpgradePremium": "Upgrade ke Premium",
+  "profileRenewPremium": "Perpanjang Premium",
+  "profileSponsorWatermark": "Watermark Sponsor",
+  "profileRemoveSponsorWatermark": "Hapus Watermark",
+  "adminAddSponsor": "Tambah Sponsor",
+  "adminManageSponsors": "Kelola Sponsor",
+  "adminSponsorName": "Nama Sponsor",
+  "adminSponsorUrl": "URL Sponsor",
+  "adminUploadLogo": "Upload Logo",
+  "adminSponsorActive": "Aktif",
+  "adminSponsorDeactivate": "Nonaktifkan",
+  "profilePremiumBenefits": "Manfaat Premium",
+  "profileWatermarkRemoval10Times": "Hapus watermark hingga 10 kali per bulan",
+  "profilePremiumNoExpiry": "Langganan premium tidak pernah kedaluwarsa",
+  "profileSelectPaymentMethod": "Pilih Metode Pembayaran",
+  "profileMultiplePaymentOptions": "Beberapa opsi pembayaran tersedia",
+  "profileManualTransfer": "Transfer Bank Manual",
+  "profileContactAdmin": "Hubungi admin untuk detail",
+  "profilePremiumActivated": "Premium Diaktifkan!",
+  "profilePremiumActivatedDesc": "Langganan premium Anda sekarang aktif. Nikmati semua manfaat premium!",
+  "commonOK": "OK",
+  "notifReferralCommissionTitle": "Hore dapat komisi {token} token dari teman referral mu",
+  "@notifReferralCommissionTitle": {
+    "placeholders": {
+      "token": { "type": "String" }
+    }
+  },
+  "notifReferralCommissionMessage": "Teman mu {friendName} melakukan Top Up pertamakalinya. Yeay dapat {token} token",
+  "@notifReferralCommissionMessage": {
+    "placeholders": {
+      "friendName": { "type": "String" },
+      "token": { "type": "String" }
+    }
+  },
+  "commissionReferralDescription": "Kamu dapat komisi {token} token dari teman referral mu",
+  "@commissionReferralDescription": {
+    "placeholders": {
+      "token": { "type": "String" }
+    }
+  }
+}

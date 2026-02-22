@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "nanobananacomic-482111",
+  "private_key_id": "e42ec18babab6825fb4d3b6efb5545fdfa875b6e",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQCtXUPueQxQwkLb\nF2jpeQ8ZuSaz/X6U0gS3Mof7ri+4NFYWNWVpe4PiVRaMH+sdHC0MxhKmlq9/idnm\nXiX5eAErJcsQ7NkxaBIu8v0YroMc/dcutJXjlAdGZfMXCxIb23YjICvlkjFzTNYb\n85KTHE18JHAoTjDm3cgUNDgy5CJLiLYivUilQTZxL9Z2pgfMIqH8Eq+x/Xv/9MbL\nLnmX/3OXF/69cdJmQaYexI3rAcC2S/hQxJgrQDfBhWyaR0Kbbl0c8lLBGComIXUs\nmSmO7P7ICpDLyCgna5U/x72wdTki66uGBPzPTFKtSAVnYmd9yAFYbJlxj+DhLQN8\nPWiK29UtAgMBAAECggEAHRbu+OMhXKS4DKTBMxnf3YhalO2WcZjK90V4mVPZSH6p\nqkjT5y71SoNOCP2rGSOa8I+E3iSfNpaWNEg8dX98LLYG/KRNbnOgx3V44A0aTYFP\ne9QL6ZezX83oDAgMxhVdXZf+naMZ/peYPrDweZRQcSH5Gt5B6N8yfSdk/a8XjRZR\nAfmyR8fBIKsh5oSw7TsASntzq0Zy4Nq87Oexqan5AKAhLSxRRtU/wkNcI6KgweBn\nAWS0u3ZShMx8xfby69wKr2aYtv1tqRQJgrb8XZ1HmPKLVT9cne3xhUCWPCxC1zF2\n+T9H3cHX2/hdB06JksaHHsErvYDRIfRBQRBSu3YgSQKBgQDZ/KzleCLapsD3eg21\nfcBs6qzws86EIczgNmjBRpZ8p4w5or/dcXMJBbbe/Z9PepoMajK9L+GmJjEe4JTa\n7hc6yP4Ff1zSv2Z/7TNHI+Wc3A5v+5fu63r3WzUtWhV43NaC7rXAG4QRCb8wsmMg\nakCXD8daVKU7b79F+KEA97PwFQKBgQDLmI3ewywbeJNxEwjPUco51Dr+0IGShM/V\nUORdsxsFRg/CHhCkWluiMKOE2Xlo/3eJ+tFt19xlPqE5PBA2eulqkN7XU3qqy2R9\nWhCagshEPah3ZRp9SQiFMErxxKTPSMsepU5odhMk6QlRHvPoiU3P7XbSQONYTj0E\nXS4rNEV+uQKBgQCgjdiSku+o+BU8sasTN/HYxuhlySmcbIDHy4tQf7srSQShFtwW\nMA84X/sXNtp14alA559DdNbQV2TqhyNcNOzrIUrnpa0qlErcgkq4ZRojdHk1xatc\nEBjbw1PheW5DPPTKLyOywRF+sx0csucL4vZ7zOVaBOpGYsIQuVVsrwTbGQKBgQCI\n7CkFVocUVov6MM3s99mj+KpQcpOhoTZRBN0AcxLKAitY5nVUwvv7YPCnyMZRKfYP\n0qIEWHb9lBhDcLSKnzDZnWJwt9C4ip8jem3OLARZeIoS+ejNt09Gm4rbe99HFHKe\nQpgvwrDvUtYUO1fX3Hd7Tf1qO39qBPweMjh5j+bo6QKBgFWeknfhrldKY5PzANqz\nKUu/gHSN/56zcGEvcw4mghVCc77pI2CwCQUrB5p3vevsdr+UnOzs+JN2w1K0mFf2\n2sOvGzNofWCmPkmUsGe7QFnFNnP3syH5yYyr4eX8sZTs2ucOtp5y8Kt8I46jPI9I\n6Wu+OWxwkA2zl3bgCX52pFV+\n-----END PRIVATE KEY-----\n",
+  "client_email": "github-action-hosting@nanobananacomic-482111.iam.gserviceaccount.com",
+  "client_id": "114849030945994916714",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/github-action-hosting%40nanobananacomic-482111.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

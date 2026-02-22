@@ -1,0 +1,21 @@
+targets:
+  $default:
+    builders:
+      go_router_builder:
+        generate_for:
+          include:
+            - lib/core/router/**.dart
+
+      json_serializable:
+        options:
+          field_rename: snake
+
+      retrofit_generator:
+        generate_for:
+          include:
+            - lib/repositories/**.dart
+
+    sources:
+      exclude:
+        - lib/.conform*.dart
+        - lib/**/.conform*.dart

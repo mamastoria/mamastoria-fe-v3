@@ -1,0 +1,58 @@
+  Generating the build script.
+  Compiling the build script.
+W ../../../../AppData/Local/Pub/Cache/hosted/pub.dev/retrofit_generator-10.0.0/lib/src/generator.dart:905:38: Error: The type 'Parser' is not exhaustively matched by the switch cases since it doesn't match 'Parser.DartMappable'.
+   - 'Parser' is from 'package:retrofit/http.dart' ('../../../../AppData/Local/Pub/Cache/hosted/pub.dev/retrofit-4.9.2/lib/http.dart').
+  Try adding a default case or cases that match 'Parser.DartMappable'.
+              switch (clientAnnotation.parser) {
+                                       ^
+  ../../../../AppData/Local/Pub/Cache/hosted/pub.dev/retrofit_generator-10.0.0/lib/src/generator.dart:969:38: Error: The type 'Parser' is not exhaustively matched by the switch cases since it doesn't match 'Parser.DartMappable'.
+   - 'Parser' is from 'package:retrofit/http.dart' ('../../../../AppData/Local/Pub/Cache/hosted/pub.dev/retrofit-4.9.2/lib/http.dart').
+  Try adding a default case or cases that match 'Parser.DartMappable'.
+              switch (clientAnnotation.parser) {
+                                       ^
+  ../../../../AppData/Local/Pub/Cache/hosted/pub.dev/retrofit_generator-10.0.0/lib/src/generator.dart:1044:38: Error: The type 'Parser' is not exhaustively matched by the switch cases since it doesn't match 'Parser.DartMappable'.
+   - 'Parser' is from 'package:retrofit/http.dart' ('../../../../AppData/Local/Pub/Cache/hosted/pub.dev/retrofit-4.9.2/lib/http.dart').
+  Try adding a default case or cases that match 'Parser.DartMappable'.
+              switch (clientAnnotation.parser) {
+                                       ^
+  ../../../../AppData/Local/Pub/Cache/hosted/pub.dev/retrofit_generator-10.0.0/lib/src/generator.dart:1189:36: Error: The type 'Parser' is not exhaustively matched by the switch cases since it doesn't match 'Parser.DartMappable'.
+   - 'Parser' is from 'package:retrofit/http.dart' ('../../../../AppData/Local/Pub/Cache/hosted/pub.dev/retrofit-4.9.2/lib/http.dart').
+  Try adding a default case or cases that match 'Parser.DartMappable'.
+            switch (clientAnnotation.parser) {
+                                     ^
+  ../../../../AppData/Local/Pub/Cache/hosted/pub.dev/retrofit_generator-10.0.0/lib/src/generator.dart:1743:34: Error: The type 'Parser' is not exhaustively matched by the switch cases since it doesn't match 'Parser.DartMappable'.
+   - 'Parser' is from 'package:retrofit/http.dart' ('../../../../AppData/Local/Pub/Cache/hosted/pub.dev/retrofit-4.9.2/lib/http.dart').
+  Try adding a default case or cases that match 'Parser.DartMappable'.
+          switch (clientAnnotation.parser) {
+                                   ^
+  ../../../../AppData/Local/Pub/Cache/hosted/pub.dev/retrofit_generator-10.0.0/lib/src/generator.dart:1794:34: Error: The type 'Parser' is not exhaustively matched by the switch cases since it doesn't match 'Parser.DartMappable'.
+   - 'Parser' is from 'package:retrofit/http.dart' ('../../../../AppData/Local/Pub/Cache/hosted/pub.dev/retrofit-4.9.2/lib/http.dart').
+  Try adding a default case or cases that match 'Parser.DartMappable'.
+          switch (clientAnnotation.parser) {
+                                   ^
+  ../../../../AppData/Local/Pub/Cache/hosted/pub.dev/retrofit_generator-10.0.0/lib/src/generator.dart:1918:34: Error: The type 'Parser' is not exhaustively matched by the switch cases since it doesn't match 'Parser.DartMappable'.
+   - 'Parser' is from 'package:retrofit/http.dart' ('../../../../AppData/Local/Pub/Cache/hosted/pub.dev/retrofit-4.9.2/lib/http.dart').
+  Try adding a default case or cases that match 'Parser.DartMappable'.
+          switch (clientAnnotation.parser) {
+                                   ^
+  ../../../../AppData/Local/Pub/Cache/hosted/pub.dev/retrofit_generator-10.0.0/lib/src/generator.dart:2056:38: Error: The type 'Parser' is not exhaustively matched by the switch cases since it doesn't match 'Parser.DartMappable'.
+   - 'Parser' is from 'package:retrofit/http.dart' ('../../../../AppData/Local/Pub/Cache/hosted/pub.dev/retrofit-4.9.2/lib/http.dart').
+  Try adding a default case or cases that match 'Parser.DartMappable'.
+              switch (clientAnnotation.parser) {
+                                       ^
+  ../../../../AppData/Local/Pub/Cache/hosted/pub.dev/retrofit_generator-10.0.0/lib/src/generator.dart:2788:34: Error: The type 'Parser' is not exhaustively matched by the switch cases since it doesn't match 'Parser.DartMappable'.
+   - 'Parser' is from 'package:retrofit/http.dart' ('../../../../AppData/Local/Pub/Cache/hosted/pub.dev/retrofit-4.9.2/lib/http.dart').
+  Try adding a default case or cases that match 'Parser.DartMappable'.
+          switch (clientAnnotation.parser) {
+                                   ^
+  ../../../../AppData/Local/Pub/Cache/hosted/pub.dev/retrofit_generator-10.0.0/lib/src/generator.dart:2819:30: Error: The type 'Parser' is not exhaustively matched by the switch cases since it doesn't match 'Parser.DartMappable'.
+   - 'Parser' is from 'package:retrofit/http.dart' ('../../../../AppData/Local/Pub/Cache/hosted/pub.dev/retrofit-4.9.2/lib/http.dart').
+  Try adding a default case or cases that match 'Parser.DartMappable'.
+      switch (clientAnnotation.parser) {
+                               ^
+  ../../../../AppData/Local/Pub/Cache/hosted/pub.dev/retrofit_generator-10.0.0/lib/src/generator.dart:2831:30: Error: The type 'Parser' is not exhaustively matched by the switch cases since it doesn't match 'Parser.DartMappable'.
+   - 'Parser' is from 'package:retrofit/http.dart' ('../../../../AppData/Local/Pub/Cache/hosted/pub.dev/retrofit-4.9.2/lib/http.dart').
+  Try adding a default case or cases that match 'Parser.DartMappable'.
+      switch (clientAnnotation.parser) {
+                               ^
+E Failed to compile build script. Check builder definitions and generated script .dart_tool/build/entrypoint/build.dart.

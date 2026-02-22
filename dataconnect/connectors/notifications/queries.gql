@@ -1,0 +1,12 @@
+query ListNotifications @auth(level: PUBLIC) {
+  notifications(orderBy: [{ id: DESC }]) {
+    id
+    readAt
+  }
+}
+
+query NotificationCount @auth(level: PUBLIC) {
+  notifications(where: { readAt: { eq: null } }) {
+    id
+  }
+}

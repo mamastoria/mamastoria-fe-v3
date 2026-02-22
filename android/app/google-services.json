@@ -1,0 +1,78 @@
+{
+  "project_info": {
+    "project_number": "1089713441636",
+    "project_id": "nanobananacomic-482111",
+    "storage_bucket": "nanobananacomic-482111.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1089713441636:android:193e0e7ffa8fbc27894871",
+        "android_client_info": {
+          "package_name": "com.mamastoria.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1089713441636-7spjtet94vje9ernfjnc1ts10huus487.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.mamastoria.app",
+            "certificate_hash": "bf541cc79ccb6a2dcf37d510ef60d4a29ea3d245"
+          }
+        },
+        {
+          "client_id": "1089713441636-9io2c6e1g0ktvjeaoc24ve7ip4h6gf1g.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.mamastoria.app",
+            "certificate_hash": "c8596160aef207b205df0782aec879f6b4854830"
+          }
+        },
+        {
+          "client_id": "1089713441636-fbn074ojkh9ccbjcdliaiuncv3e2lo9d.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.mamastoria.app",
+            "certificate_hash": "511815772c34142d70725747447a961ed9e8d602"
+          }
+        },
+        {
+          "client_id": "1089713441636-fv0khnam30oh590o0n9vppl5slsqb3vd.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.mamastoria.app",
+            "certificate_hash": "7fde92218cacf529f7afb318a8b9d75b18510bb9"
+          }
+        },
+        {
+          "client_id": "1089713441636-2s0edo82perjnas74cfrev9rcltht7bj.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBWwML9exhoJkV4vQ1ZQVGIyezMk58FsBM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1089713441636-2s0edo82perjnas74cfrev9rcltht7bj.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1089713441636-utav1bb3pprjvv18nn31e2gs8e0m5vid.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.mamastoria.nanobanana"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

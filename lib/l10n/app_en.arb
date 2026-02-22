@@ -1,0 +1,1195 @@
+{
+  "@@locale": "en",
+  "commonNext": "Next",
+  "commonConfirm": "Confirm",
+  "navHome": "Home",
+  "navCreateComic": "Create Comic",
+  "navTopUp": "Top Up",
+  "navNotification": "Notification",
+  "navProfile": "Profile",
+  "navReferral": "Referral",
+  "commonNow": "Now",
+  "commonLanguage": "Language",
+  "commonLogout": "Logout",
+  "commonLogoutConfirmTitle": "Logout from MamaStoria?",
+  "commonLogoutConfirmContent": "Are you sure you want to logout from MamaStoria?",
+  "commonLogin": "Log In",
+  "commonSignup": "Sign Up",
+  "commonOr": "Or",
+  "commonMonth": "Month",
+  "commonWithGoogle": "{text} with Google",
+  "commonWithApple": "{text} with Apple",
+  "commonForgotPassword": "Forgot password?",
+  "commonVerify": "Verify",
+  "commonSending": "Sending...",
+  "commonSeconds": "{seconds} Seconds",
+  "commonResend": "Resend",
+  "commonLater": "Nanti",
+  "commonSendCode": "Send Code",
+  "commonCurrentlyPopular": "Currently Popular",
+  "commonRecentlyRead": "Recently Read",
+  "commonSeeAll": "See All",
+  "commonSeeMore": "See More",
+  "commonLoadMore": "Load More",
+  "commonRetry": "Try Again",
+  "commonBack": "Back",
+  "commonPrivacyPolicy": "Privacy Policy",
+  "commonDeleteAccount": "Delete Account",
+  "commonDeleteAccountWarning": "Are you sure you want to delete your account? This action cannot be undone.",
+  "accountDeletedTitle": "Account Deleted",
+  "accountDeletedSubtitle": "Your account has been successfully deleted. Thank you for using MamaStoria. We hope to see you again!",
+  "accountDeletedBackToLogin": "Back to Login",
+  "accountDeletedRegister": "Create New Account",
+  "commonUntitledComic": "Untitled Comic",
+  "commonReadedTimes": "{count, plural, zero{No one has read this yet} one{Readed {count} time} other{Readed {count} times}}",
+  "commonMonthShort": "/mo",
+  "commonYouGet": "You Get",
+  "commonSubscribePlan": "Subscribe to {planName}",
+  "@commonSubscribePlan": {
+    "placeholders": {
+      "planName": {
+        "type": "String"
+      }
+    }
+  },
+  "@commonReadedTimes": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "compact"
+      }
+    }
+  },
+  "errorGeneral": "A problem occurred, please try again",
+  "errorGeneralTitle": "Something went wrong",
+  "errorGeneralMessage": "Un unexcpeted error occured.\nPlease try again",
+  "formFullNameLabel": "Full Name",
+  "formEmailLabel": "Email",
+  "formReferralCodeLabel": "Referral Code",
+  "formPhoneNumberLabel": "Phone Number",
+  "formPasswordLabel": "Password",
+  "formPasswordHint": "Enter password (min. 8 characters)",
+  "formConfirmPasswordHint": "Repeat password",
+  "formInputHint": "Enter {value}",
+  "formConfirmPasswordErrorUnmatch": "Confirm password doesn’t match. Make sure both are the same.",
+  "formTellIdeaHint": "Tell us your story",
+  "homeSearchStory": "Search Story",
+  "homeGreeting": "What story do you want to read today?",
+  "homeGreetingUser": "Hello, {name}",
+  "homeExplorePopular": "Explore Popular Comics",
+  "homeExploreByGenre": "Explore by Genre",
+  "homeCreatorSearchHint": "Search your favorite creator",
+  "genreFamilyKids": "Family &\nChildren",
+  "genreAdventureFantasy": "Adventure &\nFantasy",
+  "genreComedyLifestyle": "Comedy &\nLifestyle",
+  "genreDramaInspiration": "Drama &\nInspiration",
+  "commonSearch": "Search",
+  "comicShareTitle": "Share comic",
+  "comicShareOther": "Others",
+  "comicCommentsTitle": "Comments",
+  "comicLoginPrompt": "Log in to see and add comments",
+  "comicSimilarComics": "Similar Comics",
+  "comicOpenApp": "Open Application",
+  "comicDownloadApp": "Download App",
+  "comicCopyLinkSuccess": "Comic link copied successfully",
+  "comicOpenAppError": "Failed to open app: {error}",
+  "comicReadAtMamaStoria": "Read {title} comic at MamaStoria! {url}\n\nDownload now!",
+  "onboardingPage1Title": "Turn Your Story into a Digital Comic",
+  "onboardingPage1Subtitle": "MamaStoria, where a mother’s love and stories inspire the world",
+  "onboardingPage2Title": "Creative and Profitable",
+  "onboardingPage2Subtitle": "Publish your comic on MamaStoria, accompany kids in reading, and earn income.",
+  "onboardingPage3Title": "Invite Friends, Get Rewards!",
+  "onboardingPage3Subtitle": "Share MamaStoria with your friends. For every friend who joins, you can get exciting rewards.",
+  "onboardingToLoginAction": "Log in to MamaStoria",
+  "onboardingPostLoginCommissionTitle": "💰 Earn Unlimited Income!",
+  "onboardingPostLoginCommissionSubtitle": "Get extra income in an easy way",
+  "onboardingPostLoginCommissionReferFriend": "🤝 Invite Friends to Register & Top Up",
+  "onboardingPostLoginCommissionReferFriendValue": "10 Token Commission",
+  "onboardingPostLoginCommissionReadDownload": "⭐ Read, Download, Print",
+  "onboardingPostLoginCommissionReadDownloadValue": "0.25 Token Commission per Read",
+  "onboardingPostLoginCommissionTrending": "🚀 Content Enters Trending",
+  "onboardingPostLoginCommissionTrendingValue": "5–50 Token Bonus",
+  "onboardingPostLoginCommissionDailyMission": "🎯 Creator Daily Missions",
+  "onboardingPostLoginCommissionDailyMissionValue": "1–5 Token Bonus per Mission",
+  "onboardingPostLoginCommissionFastWithdrawal": "🏦 Fast Fund Withdrawal",
+  "onboardingPostLoginCommissionFastWithdrawalValue": "Minimum 100 Tokens",
+  "onboardingPostLoginTokenUsageTitle": "📊 Token Usage Terms",
+  "onboardingPostLoginTokenUsageSubtitle": "Token costs for each activity",
+  "onboardingPostLoginTokenUsageCreateComic": "Create Comic",
+  "onboardingPostLoginTokenUsageReadComic": "Read/Watch Comic",
+  "onboardingPostLoginTokenUsageCreateVideo": "Create Video",
+  "onboardingPostLoginTokenUsageDownloadPdf": "Download PDF",
+  "onboardingPostLoginTokenUsageDownloadMp4": "Download MP4",
+  "onboardingPostLoginTokenUsagePrintHd": "Print HD",
+  "onboardingPostLoginTokenUsageRemoveWatermark": "Sponsor Logo",
+  "onboardingPostLoginTokenUsagePrintSouvenir": "Print Souvenir",
+  "onboardingPostLoginTokenUsageFooter": "Tokens are automatically deducted when using features.",
+  "onboardingPostLoginTokenPackagesTitle": "🎯 Token Packages Available",
+  "onboardingPostLoginTokenPackagesSubtitle": "Choose a token package to start creating",
+  "onboardingPostLoginTokenPackageBasicDesc": "Suitable for beginners",
+  "onboardingPostLoginTokenPackageStandardDesc": "Best seller",
+  "onboardingPostLoginTokenPackagePremiumDesc": "Save a lot",
+  "onboardingPostLoginTokenPackageBusinessDesc": "Professional",
+  "onboardingPostLoginTokenPackagePopular": "⭐ POPULAR",
+  "onboardingPostLoginTokenPackagesFooter": "Tokens can be purchased via the Top Up menu after registration",
+  "onboardingPostLoginStartNow": "Start Now",
+  "loginTitle": "Log in to MamaStoria",
+  "loginPrompt": "Already joined? ",
+  "signupTitle": "Sign Up & Start Your Story on MamaStoria!",
+  "signupPhoneNumberHelper": "We will send a verification code to your phone number for your account security.",
+  "signupPrompt": "New to Mama Story? ",
+  "verificationTitle": "Enter Verification Code",
+  "verificationOtpSent": "We have sent an OTP code to the number",
+  "verificationEnterCode": "Enter the code to continue.",
+  "verificationOtpError": "ups the code you entered is incorrect, please try again",
+  "verificationNotReceived": "Didn’t receive the code? ",
+  "forgotPasswordSubtitle": "Enter the phone number registered with Mama Story. We'll send you a code to reset your password.",
+  "changePasswordTitle": "Create new password",
+  "changePasswordSubtitle": "Your new password must be different from your previous password.",
+  "changePasswordCta": "Change Password",
+  "popupAccountNotVerifiedTitle": "Account Not Verified",
+  "popupAccountNotVerifiedSubtext": "Please verify your phone number first to continue using Mama Story.",
+  "generateComicTitle": "Tell Us Your Idea",
+  "generateComicSubtitle": "Write or share your story idea. Mama Storia will turn it into a fun and colorful comic.",
+  "selectCharacterTitle": "Select Character",
+  "selectCharacterSubtitle": "Who is the main character in your story? Choose a character who will bring this story to life.",
+  "selectStorySettingTitle": "Choose an interesting story setting",
+  "selectStorySettingSubtitle": "Determine the setting of your story, a park, a school, a forest, or a fantasy world.",
+  "selectStorySettingCta": "Look what you have created",
+  "processingDraftTitle": "Creating Your Comic ✨",
+  "processingDraftSubtext": "Our AI is turning your story into an amazing comic. This may take a little while.",
+  "processingDraftOptionStay": "Stay on This Page",
+  "processingDraftOptionLeave": "Leave and Come Back Later",
+  "processingDraftNote": "You'll get a notification once your comic is ready.",
+  "downloadingComicTitle": "Downloading Your Comic 📚",
+  "downloadingComicSubtext": "Please wait a moment, we’re preparing your comic for download.",
+  "downloadCompleteTitle": "Download Successful",
+  "downloadCompleteSubtext": "Your comic has been saved to your device. You can open it anytime, even without an internet connection.",
+  "downloadCompleteCtaText": "Open File",
+  "bannerSubscriptionTitle": "Access all comics starting from",
+  "referralTitle": "Share Your Referral Code",
+  "referralSubtext": "Share this code with your friends and get rewards!",
+  "referralCopySuccess": "Referral code copied to clipboard!",
+  "referralCtaText": "Copy Code",
+
+  "notificationDownloadSubtext": "Tap to see",
+
+  "formatCurrency": "{value}",
+  "@formatCurrency": {
+    "description": "A currency with a formatted int parameter",
+    "placeholders": {
+      "value": {
+        "type": "int",
+        "format": "compactCurrency",
+        "optionalParameters": {
+          "decimalDigits": 2
+        }
+      }
+    }
+  },
+  "formatCompact": "{count}",
+  "@formatCompact": {
+    "description": "A message with a formatted int parameter",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "compact"
+      }
+    }
+  },
+  "dateYMMMMd": "{date}",
+  "@dateYMMMMd": {
+    "placeholders": {
+      "date": {
+        "type": "DateTime",
+        "format": "yMMMMd"
+      }
+    }
+  },
+  "commonClose": "Close",
+  "commonIndonesian": "Indonesian",
+  "commonEnglish": "English",
+  "commonSelectLanguage": "Select Language",
+  "commonUser": "User",
+  "commonEdit": "Edit",
+  "commonRating": "Rating",
+  "profileContactUs": "Contact Us",
+  "profileContactUsPrompt": "Choose how to contact us:",
+  "profileEmailError": "Email could not be opened",
+  "profileWhatsappError": "WhatsApp could not be opened",
+  "profileFollowersCount": "{count} Followers",
+  "@profileFollowersCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "profileFollowingCount": "{count} Following",
+  "@profileFollowingCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "profileTokenBalance": "Token Balance",
+  "profileTokenAmount": "{amount} Token",
+  "profileTopUp": "Top Up",
+  "profileCommunityInspirator": "Community Inspirator",
+  "profileMyComics": "My Comics",
+  "profileTransactionHistory": "Transaction History",
+  "profileCommission": "Commission",
+  "profileWithdrawal": "Withdrawal",
+  "profileFamilyMode": "Family Mode (Social)",
+  "profileFamilySettings": "Family Settings",
+  "profileFamilySettingsDesc": "Set social interaction permissions (comments & posts) for this account.",
+  "profileSocialFeatures": "Social Features",
+  "profileSocialFeaturesEnabledDesc": "Enabled: Users can comment and interact. Ensure parental supervision.",
+  "profileSocialFeaturesDisabledDesc": "Disabled: Users cannot post comments. Safe mode for children.",
+  "profileSelfMadeComics": "My Own Comics",
+  "profileSeeMyComics": "See My Comics",
+  "profileDeleteAccountRequestSent": "Account deletion request sent. Admin will process within 24 hours.",
+  "profileSocialFeaturesEnabled": "Social features enabled",
+  "profileSocialFeaturesDisabled": "Social features disabled",
+  "safetyParentalGateTitle": "Parental Verification",
+  "safetyParentalGatePrompt": "To continue, please answer the following question:",
+  "safetyParentalGateQuestion": "What is {a} x {b}?",
+  "@safetyParentalGateQuestion": {
+    "placeholders": {
+      "a": { "type": "int" },
+      "b": { "type": "int" }
+    }
+  },
+  "safetyParentalGateInputHint": "Answer",
+  "safetyParentalGateError": "Wrong answer. Try again.",
+  "safetySafetyReminderTitle": "Online Safety Reminder",
+  "safetySafetyReminderHeadline": "Stay Safe While Interacting!",
+  "safetySafetyReminderBullet1": "Never share personal information (phone number, address, school name) with strangers.",
+  "safetySafetyReminderBullet2": "Be careful talking to people you don't know.",
+  "safetySafetyReminderBullet3": "Report inappropriate or suspicious behavior.",
+  "safetySafetyReminderFooter": "By enabling this feature, you (Parent/Guardian) agree to allow social interaction in this app.",
+  "commonCancel": "Cancel",
+  "commonUnderstandAndContinue": "I Understand & Continue",
+  "commonLoading": "Loading...",
+  "commonProcessing": "Processing...",
+  "commonPaymentProcessing": "Processing payment...",
+  "commonPaymentSuccess": "Payment successful",
+  "commonPaymentFailed": "Payment failed or cancelled",
+  "commonPaymentFailedWithError": "Payment failed: {error}",
+  "@commonPaymentFailedWithError": {
+    "placeholders": {
+      "error": {"type": "String"}
+    }
+  },
+  "commonSave": "Save",
+  "commonDelete": "Delete",
+  "commonDeleteConfirmTitle": "Delete Confirmation",
+  "commonDeleteConfirmContent": "Are you sure you want to delete this? This action cannot be undone.",
+  "commonLoadingData": "Loading data, please wait...",
+  "commonNoData": "No data yet",
+  "commonNoNotification": "No notifications yet",
+  "commonReadAll": "Read All",
+  "commonService": "Service",
+  "commonMyComic": "My Comic",
+  "commonMonthShort": "/month",
+  "commonYouGet": "You Get",
+  "commonSubscribePlan": "Subscribe {name}",
+  "@commonSubscribePlan": {
+    "placeholders": {
+      "name": {"type": "String"}
+    }
+  },
+  "commonErrorLoading": "Failed to load data: {error}",
+  "@commonErrorLoading": {
+    "placeholders": {
+      "error": {"type": "String"}
+    }
+  },
+  "commonDraftDeleted": "Comic successfully deleted",
+  "commonDraftDeleteFailed": "Failed to delete draft: {error}",
+  "@commonDraftDeleteFailed": {
+    "placeholders": {
+      "error": {"type": "String"}
+    }
+  },
+  "commonEditDraft": "Edit Draft",
+  "commonGenerateComic": "Generate Comic",
+  "commonGenerating": "Generating...",
+  "commonFailedGenerateDraft": "Failed to generate draft: {error}",
+  "@commonFailedGenerateDraft": {
+    "placeholders": {
+      "error": {"type": "String"}
+    }
+  },
+  "commonNoPanels": "No comic panels yet. Please create a new story.",
+  "commonFailedLoadPanels": "Failed to load panels: {error}",
+  "@commonFailedLoadPanels": {
+    "placeholders": {
+      "error": {"type": "String"}
+    }
+  },
+  "commonRefresh": "Refresh",
+  "commonBackToEditDraft": "Back to Edit Draft",
+  "commonDialog": "Dialog",
+  "commonNarration": "Narration",
+  "commonDescription": "Description",
+  "commonTokenInsufficient": "Insufficient tokens, please Top Up.",
+  "commonVideoQueued": "Video queued.",
+  "commonVideoPreparing": "Preparing video...",
+  "commonCreatingVideo": "Creating video...",
+  "commonVideoFailed": "Failed to create video.",
+  "commonWatch": "Watch ",
+  "commonRead": "Read ",
+  "commonProfileInfoUpdated": "Your profile information has been updated.",
+  "commonProfileInfo": "Profile Information",
+  "commonResetCodeSent": "Reset code has been sent to your email",
+  "commonSendResetCode": "Send Reset Code",
+  "commonVerificationCodeSent": "Verification code has been sent to your email",
+  "commonRegistrationSuccess": "Registration successful",
+  "commonRegistrationFailed": "Registration failed: {error}",
+  "@commonRegistrationFailed": {
+    "placeholders": {
+      "error": {"type": "String"}
+    }
+  },
+  "commonRegistrationSuccessLoginPending": "Registration successful, please login.",
+  "commonPermissionDenied": "Permission Denied",
+  "commonMicrophonePermission": "Please allow microphone access manually in settings",
+  "commonSettings": "Settings",
+  "commonDraftStatusLoading": "Failed to load comic status: {error}",
+  "@commonDraftStatusLoading": {
+    "placeholders": {
+      "error": {"type": "String"}
+    }
+  },
+  "commonTheme": "Theme",
+  "commonSortBy": "Sort By",
+  "commonClear": "Clear",
+  "commonApply": "Apply",
+  "commonDownloading": "Downloading...",
+  "commonDownloadComplete": "Download successful",
+  "commonDownloadFailed": "Download failed: {error}",
+  "@commonDownloadFailed": {
+    "placeholders": {
+      "error": {"type": "String"}
+    }
+  },
+  "commonPaymentTokenFailed": "Failed to process Token payment.",
+  "commonExportComic": "Export Comic",
+  "commonSelectFormat": "Select Format",
+  "commonPublish": "Publish",
+  "commonDeleteDraft": "Delete Draft?",
+  "commonDeleteDraftContent": "Deleted drafts cannot be recovered. Continue?",
+  "commonBackgroundSaved": "Background saved successfully",
+  "commonBackgroundSaveFailed": "Failed to save background: {error}",
+  "@commonBackgroundSaveFailed": {
+    "placeholders": {
+      "error": {"type": "String"}
+    }
+  },
+  "commonSaveBackground": "Save Background",
+  "commonSelectBackgrounds": "Select Backgrounds",
+  "commonEditDialog": "Edit Dialog",
+  "commonTypeDialogHere": "Type or tell the dialog here",
+  "commonApplyChanges": "Apply",
+  "commonMusic": "Music",
+  "commonCharacterSaved": "Character saved successfully",
+  "commonCharacterSaveFailed": "Failed to save character: {error}",
+  "@commonCharacterSaveFailed": {
+    "placeholders": {
+      "error": {"type": "String"}
+    }
+  },
+  "commonCharacter": "Character",
+  "commonStoryIdeaMinLength": "Story idea must be at least 10 characters",
+  "commonComicGenerateFailed": "Failed to create comic: {error}",
+  "@commonComicGenerateFailed": {
+    "placeholders": {
+      "error": {"type": "String"}
+    }
+  },
+  "commonComicNotFound": "Comic not found",
+  "commonShareComic": "Share comic",
+  "commonNoComics": "No comics yet",
+  "commonFailedLoadComics": "Failed to load comics",
+  "commonNetwork": "Network",
+  "commonNoFollowers": "No followers yet",
+  "commonNotFollowing": "Not following anyone yet",
+  "commonStopFollowing": "Stop Following",
+  "commonStopFollowingConfirm": "Stop following this user?",
+  "@commonStopFollowingConfirm": {
+    "placeholders": {
+      "name": {"type": "String"}
+    }
+  },
+  "commonFollowMe": "Follow Me",
+  "commonUser": "User",
+  "commonFailedLoadData": "Failed to load data: {error}",
+  "@commonFailedLoadData": {
+    "placeholders": {
+      "error": {"type": "String"}
+    }
+  },
+  "commonPerformance": "Performance",
+  "commonOneYear": "1 Year",
+  "commonOneMonth": "1 Month",
+  "commonOneWeek": "1 Week",
+  "commonWithdrawal": "Withdrawal",
+  "commonTransferBank": "Transfer Bank",
+  "commonEWallet": "E-Wallet",
+  "commonWithdrawalToken": "Token Withdrawal",
+  "commonConfirmWithdrawal": "Confirm Withdrawal",
+  "commonWithdrawalSuccess": "Success!",
+  "commonWithdrawalFailed": "Failed to withdraw: {error}",
+  "@commonWithdrawalFailed": {
+    "placeholders": {
+      "error": {"type": "String"}
+    }
+  },
+  "commonTopUpToken": "Top Up Token",
+  "commonSelectPackage": "Select Subscription Package:",
+  "commonSynopsis": "Synopsis",
+  "commonComments": "Comments",
+  "commonContinue": "Continue",
+  "commonFinish": "Finish",
+  "commonSkip": "Skip",
+  "commonSavingPreferences": "Saving preferences...",
+  "commonOrderSent": "Order successfully sent!",
+  "commonOrderFailed": "Failed to send order: {error}",
+  "@commonOrderFailed": {
+    "placeholders": {
+      "error": {"type": "String"}
+    }
+  },
+  "commonRequestOrder": "Request Order",
+  "commonNotifications": "Notifications",
+  "commonTopUp": "Top Up",
+  "commonDataNotFound": "Data not found",
+  "commonNoTransactionHistory": "No transaction history yet",
+  "commonVideoNotAvailable": "Video not available for this comic",
+  "commonStoragePermissionNeeded": "Storage permission is required to save.",
+  "commonVideoGenerationStarted": "Video generation started!",
+  "commonFailedStartVideoGeneration": "Failed to start video generation: {error}",
+  "@commonFailedStartVideoGeneration": {
+    "placeholders": {
+      "error": {"type": "String"}
+    }
+  },
+  "commonNoPanelsToDownload": "No images to download.",
+  "commonSystemError": "System error occurred: {error}",
+  "@commonSystemError": {
+    "placeholders": {
+      "error": {"type": "String"}
+    }
+  },
+  "commonComicPublished": "Comic published",
+  "commonComicSetPrivate": "Comic set to private",
+  "commonChangeStatusFailed": "Failed to change status: {error}",
+  "@commonChangeStatusFailed": {
+    "placeholders": {
+      "error": {"type": "String"}
+    }
+  },
+  "commonImageNotGenerated": "Image not generated yet",
+  "commonLoadComicStatusFailed": "Failed to load comic status: {error}",
+  "@commonLoadComicStatusFailed": {
+    "placeholders": {
+      "error": {"type": "String"}
+    }
+  },
+  "commonReportContent": "Report Content",
+  "commonReportContentConfirm": "Does this content contain violence, sexual elements, or hate speech?",
+  "commonCancelReport": "Cancel",
+  "commonReport": "Report",
+  "commonReportReceived": "Report received. We will review this content within 24 hours.",
+  "commonLinkCopied": "Comic link copied successfully",
+  "commonFailedOpenApp": "Failed to open app: {error}",
+  "@commonFailedOpenApp": {
+    "placeholders": {
+      "error": {"type": "String"}
+    }
+  },
+  "commonYourNetwork": "Your Network",
+  "commonDeleteDraftPanel": "Deleted draft cannot be recovered. Continue?",
+  "commonFailedProcessPayment": "Failed to process payment Token.",
+  "commonFailedDeleteDraft": "Failed to delete draft: {error}",
+  "@commonFailedDeleteDraft": {
+    "placeholders": {
+      "error": {"type": "String"}
+    }
+  },
+  "commonMustLoginFirst": "You must login first",
+
+  "signupWelcomeTitle": "Join MamaStoria! 🎨",
+  "signupWelcomeSubtitle": "Create an account and start making your own comic stories",
+  "signupBenefitUnlimitedComic": "Create unlimited comics",
+  "signupBenefitCommunity": "Join the creator community",
+  "signupBenefitFreeToken": "Get free tokens to get started",
+  "commonRegistrationSuccessOtpFailed": "Registration successful, but failed to send OTP: {error}",
+  "@commonRegistrationSuccessOtpFailed": {
+    "placeholders": {
+      "error": {"type": "String"}
+    }
+  },
+  "commonRegistrationFailedWithMessage": "Registration failed: {error}",
+  "@commonRegistrationFailedWithMessage": {
+    "placeholders": {
+      "error": {"type": "String"}
+    }
+  },
+  "formFullNameRequired": "Full name is required",
+  "formFullNameMinLength": "Name must be at least 3 characters",
+  "formFullNameMaxLength": "Name must not exceed 50 characters",
+  "formFullNameInvalid": "Name can only contain letters and spaces",
+  "formEmailRequired": "Email is required",
+  "formEmailInvalid": "Invalid email format",
+  "formEmailMaxLength": "Email must not exceed 100 characters",
+  "formPasswordRequired": "Password is required",
+  "formPasswordMinLength": "Password must be at least 8 characters",
+  "formPasswordMaxLength": "Password must not exceed 50 characters",
+  "formPasswordRequiresLetter": "Password must contain at least 1 letter",
+  "formPasswordRequiresNumber": "Password must contain at least 1 number",
+  "formPasswordConfirmationRequired": "Password confirmation is required",
+  "formPasswordConfirmationMinLength": "Password confirmation must be at least 8 characters",
+  "formPasswordConfirmationMaxLength": "Password confirmation must not exceed 50 characters",
+  "formPhoneNumberRequired": "Phone number is required",
+  "formPhoneNumberMinLength": "Phone number must be at least 10 digits",
+  "formPhoneNumberMaxLength": "Phone number must not exceed 15 digits",
+  "formPhoneNumberInvalid": "Invalid phone number format. Use format 08xxx or 628xxx",
+  "formReferralCodeMinLength": "Referral code must be at least 4 characters",
+  "formReferralCodeMaxLength": "Referral code must not exceed 20 characters",
+  "formReferralCodeInvalid": "Referral code can only contain letters and numbers",
+  "hintEmailExample": "Example: name@email.com",
+  "hintPhoneExample": "Example: 08123456789 or 628123456789",
+  "errorTipTitle": "Tips:",
+  "errorLoginInvalidTitle": "Phone number or password incorrect.",
+  "errorLoginTip1": "Make sure phone number starts with 08 or 628",
+  "errorLoginTip2": "Check your password again",
+  "errorLoginTip3": "Use \"Forgot Password?\" if you forgot",
+  "errorNetworkTitle": "Connection Problem.",
+  "errorNetworkTip1": "Check your internet connection",
+  "errorNetworkTip2": "Try again in a few moments",
+  "errorServerMessage": "Server is having issues.\n\nPlease wait a moment and try again.",
+  "errorConnectionTimeout": "Connection timeout.\n\nServer took too long to respond.\nPlease try again.",
+  "errorLoginGeneric": "Login failed.\n\nAn unexpected error occurred.\nPlease try again or contact support if the problem persists.\n\nDetail: {error}",
+  "@errorLoginGeneric": {
+    "placeholders": {
+      "error": {"type": "String"}
+    }
+  },
+  "errorCannotConnectServer": "Cannot connect to server.\n\nPlease:\n• Check your internet connection\n• Make sure you are connected to WiFi or mobile data\n• Try again in a few moments",
+  "hintStoryIdea": "Example: A mother and her child discover a little secret in the kitchen every night...",
+  "hintStoryIdeaTip": "💡 No need to be long, AI will expand it",
+  "commonSelectStyle": "Select Comic Style",
+  "commonSelectGenre": "Story Nuance",
+  "commonCreateComicNow": "Create Comic Now",
+  "commonTitle": "Title",
+  "hintComicTitle": "Example: Adventure in the magic forest",
+  "hintComicDescription": "Short story for your comic",
+  "generateComicAppBarTitle": "Tell Your Story to the World",
+  "sectionDraftProcessing": "Draft Processing",
+  "sectionImageProcessing": "Image Processing",
+  "sectionVideoProcessing": "Video Processing",
+  "sectionPublishedComics": "Published Comics",
+  "sectionPrivateComics": "Private Comics",
+  "buttonNewComic": "New Comic",
+  "buttonNewComicDesc": "Turn your idea into a picture story now!",
+  "dialogDeleteDraftTitle": "Delete Draft?",
+  "dialogDeleteDraftContent": "Deleted drafts cannot be recovered. Continue?",
+  "commonDelete": "Delete",
+  "commonCancel": "Cancel",
+  "onboardingEarnTitle": "💰 Earn Unlimited Rewards!",
+  "onboardingEarnSubtitle": "Get extra income easily",
+  "onboardingInviteFriends": "🤝 Invite Friends to Register & Top Up",
+  "onboardingInviteCommission": "10 Token Commission",
+  "onboardingReadDownloadPrint": "⭐ Read, Download, Print",
+  "onboardingReadCommission": "0.25 Token Commission per Read",
+  "onboardingTrendingContent": "🚀 Content Trends",
+  "onboardingTrendingBonus": "5–50 Token Bonus",
+  "onboardingDailyMissions": "🎯 Creator Daily Missions",
+  "onboardingMissionBonus": "1–5 Token Bonus per Mission",
+  "onboardingFastWithdrawal": "🏦 Fast Withdrawal",
+  "onboardingMinWithdrawal": "Minimum 100 Tokens",
+  "commonContinue": "Continue",
+  "commonSkip": "Skip",
+  "onboardingTokenPackagesTitle": "🎯 Available Token Packages",
+  "onboardingTokenPackagesSubtitle": "Choose a token package to start creating",
+  "onboardingPackageBeginner": "Suitable for beginners",
+  "onboardingPackageBestSeller": "Best seller",
+  "onboardingPackageSave": "Save a lot",
+  "onboardingPackageProfessional": "Professional",
+  "onboardingStartNow": "Start Now",
+  "onboardingTokenInfo": "Tokens can be purchased via Top Up menu after registration",
+  "onboardingPopular": "POPULAR",
+  "onboardingTokenUsageTitle": "📊 Token Usage Terms",
+  "onboardingTokenUsageSubtitle": "Token cost for each activity",
+  "onboardingCreateComic": "Create Comic",
+  "onboardingReadWatch": "Read/Watch Comic",
+  "onboardingCreateVideo": "Create Video",
+  "onboardingDownloadPdf": "Download PDF",
+  "onboardingDownloadMp4": "Download MP4",
+  "onboardingPrintHd": "Print HD",
+  "onboardingRemoveWatermark": "Sponsor Logo",
+  "onboardingPrintSouvenir": "Print Souvenir",
+  "onboardingAutoDeduct": "Tokens are automatically deducted when using features.",
+  "commonSavingPreferences": "Saving preferences...",
+  "commonError": "Error: ",
+  "tourCreateComicTitle": "Create Comic",
+  "tourCreateComicDesc": "Be a story creator! Click here to start creating your own comic with the help of advanced and easy-to-use AI.",
+  "tourTopUpTitle": "Top Up",
+  "tourTopUpDesc": "Get MamaStoria Coins to access premium features, create unlimited comics, and support your favorite creators.",
+  "tourNotificationTitle": "Notifications",
+  "tourNotificationDesc": "Get the latest updates about your comics, comments, and other important information so you don't miss anything.",
+  "tourProfileTitle": "Profile",
+  "tourProfileDesc": "Manage your account, view transaction history, and check your comic collection here.",
+  "tourReadyToCreateTitle": "Ready to Create?",
+  "tourReadyToCreateDesc": "You have completed the tour. Now is the time to pour your imagination into amazing comic works!",
+  
+  "searchPlaceholderCreator": "Search your favorite creator",
+  "buttonSearch": "Search",
+  "filterTitle": "Filter",
+  "filterTheme": "Theme",
+  "filterSortBy": "Sort By",
+  "filterClear": "Clear",
+  "filterApply": "Apply",
+
+  "walletCurrentBalance": "Current Token Balance",
+  "topUpSelectPackage": "Select a token package to purchase.",
+  "topUpBestSeller": "BEST SELLER",
+  "topUpBuyNow": "Buy Now",
+  "topUpSelectPackageBtn": "Select Package",
+  "commonLoading": "Loading...",
+  "commonProcessing": "Processing...",
+  "paymentSuccessTitle": "Payment Successful!",
+  "paymentSuccessMessage": "Yay! You just added {amount} tokens to your account.",
+  "paymentTotalBalanceNow": "Total Balance Now",
+  "paymentStartCreating": "Start Creating",
+  "paymentFailed": "Withdrawal failed: {error}",
+  "paymentConfirmWithdrawal": "Confirm Withdrawal",
+
+  "comicRead": "Read",
+  "comicWatch": "Watch",
+  "comicCreateVideo": "Create Video",
+  "comicPreparingVideo": "Preparing Video...",
+  "comicVideoQueued": "Video queued.",
+  "comicVideoFailed": "Failed to create video.",
+  "comicService": "Service",
+  "comicYourComic": "Your Comic",
+  "comicShareTitle": "Share comic",
+  "comicLinkCopied": "Comic link copied",
+  "comicReportContent": "Report Content",
+  "comicReportBody": "Does this content contain violence, sexual content, or hate speech?",
+  "comicReportSuccess": "Report received. We will review this content within 24 hours.",
+  "comicSimilar": "Similar Comics",
+  "comicCommentsTitle": "{count} Comments",
+  "comicShareText": "Read comic {title} on Mama Storia! {url}\n\nDownload now!",
+
+  "commissionTitle": "Commission",
+  "commissionAvailable": "Available Commission (Tokens)",
+  "commissionFormula": "Commission = 0.25 × service rate",
+  "commissionWithdraw": "Withdraw",
+  "commissionHistory": "Commission History",
+  "commissionEmpty": "No commission data yet",
+  "commissionTotalLabel": "Total",
+  "commissionDateLabel": "Date",
+  "commissionTokenLabel": "token",
+  "commissionLoadError": "Failed to load commission data",
+  "commissionErrorSubtitle": "An error occurred while fetching data. Please try again.",
+  "commissionFromReadingTitle": "Commission from comic reading: {title}",
+  "commissionComicReadDetail": "Your comic: {title} was read/watched. Yay you got {token} tokens",
+  "commissionGeneralReadDetail": "Someone watched/read your comic, you got {token} token commission",
+  "withdrawTitle": "Withdraw Tokens",
+  "withdrawForm": "Withdrawal Form",
+  "withdrawFormSubtitle": "Ensure data is entered correctly",
+  "withdrawAmount": "Amount of Tokens to Withdraw",
+  "withdrawAmountHint": "Minimum {min} tokens (≈ {rupiah})",
+  "withdrawMethod": "Withdrawal Method",
+  "withdrawBank": "Bank Transfer",
+  "withdrawEWallet": "E-Wallet",
+  "withdrawBankName": "Bank Name",
+  "withdrawAccountName": "Account Holder Name",
+  "withdrawAccountNumber": "Account Number",
+  "withdrawEWalletProvider": "E-Wallet Provider",
+  "withdrawEWalletAccountName": "E-Wallet Account Name",
+  "withdrawEWalletNumber": "E-Wallet Number",
+  "withdrawEmail": "Active Email",
+  "withdrawWhatsApp": "WhatsApp Number",
+  "withdrawNote": "Additional Notes (optional)",
+  "withdrawAgreement": "I declare that the data I entered is correct and verifiable",
+  "withdrawSendRequest": "Send Withdrawal Request",
+  "withdrawSuccessTitle": "Success!",
+  "withdrawSuccessMessage": "Your withdrawal request has been sent.\nPlease wait for confirmation from the admin team.",
+  "withdrawSelectBank": "Select Bank",
+  "withdrawSelectEWallet": "Select E-Wallet",
+  "withdrawHintName": "Name as in account",
+  "withdrawHintNumber": "Example: 0123456789",
+  "withdrawHintPhone": "Example: 08xxxxxxxxxx",
+  "withdrawHintEmail": "email@example.com",
+  "withdrawDataUsageWarning": "This data is used for verification & withdrawal confirmation.",
+
+  "referralTitle": "Referral",
+  "referralCodeTitle": "Your Referral Code",
+  "referralCodeCopied": "Code copied successfully",
+  "referralInvite": "Invite friends and have them enter your referral code when they register. Get 10 Tokens",
+  "referralEarningTitle": "💰 Earn Unlimited Rewards",
+  "referralFriendsList": "Friends List",
+  "referralNoFriends": "No friends have joined yet",
+
+  "transactionTitle": "Transaction History",
+  "transactionTotalHistory": "Total History",
+  "transactionTokenIn": "Tokens In",
+  "transactionTokenOut": "Tokens Out",
+  "transactionEmpty": "No transaction history",
+  "transactionDate": "Date",
+  "transactionType": "Type",
+  "commonOkReady": "Ok, ready",
+  "commonDone": "Done",
+  "dateFilterLabel": "Filter Date",
+  "withdrawNoteHint": "Write additional notes if any...",
+  "referralInviteFriendsAction": "Invite friends register & Top Up",
+  "referralCommissionReward": "Commission 10 token",
+  "referralLoadError": "Failed to load referral list",
+
+  "genreFamilyFiction": "Family Fiction",
+  "genreSliceOfLife": "Slice of Life",
+  "genreComedy": "Comedy",
+  "genreAdventure": "Adventure",
+  "genreFable": "Fable",
+  "genreFantasy": "Fantasy",
+  "genreMystery": "Mystery",
+  "genreDrama": "Drama & Inspiration",
+  "genreEducation": "Education",
+  "genreHistory": "History & Legend",
+  "genreCulinary": "Culinary",
+  "genreSuperhero": "Superhero",
+
+  "draftLoadError": "Failed to load drafts",
+  "videoLoadError": "Failed to load videos",
+  "publishedLoadError": "Failed to load published comics",
+  "draftEmpty": "No drafts without images at the moment",
+  "imageEmpty": "No images in process at the moment",
+  "videoEmpty": "No videos in process at the moment",
+  "publishedEmpty": "No published comics at the moment",
+  "privateComicsEmpty": "No private comics yet",
+  "insufficientCoinMessage": "Sorry, your coins are insufficient. You need at least {cost} Coins to create a comic. Please top up first.",
+  "draftDeleteSuccess": "Comic successfully deleted",
+  "draftDeleteError": "Failed to delete draft: {error}",
+  "comicStatusLoadError": "Failed to load comic status: {error}",
+  "statusPreparingScriptLabel": "Preparing Script",
+  "statusPreparingScriptSubtitle": "AI is writing story",
+  "statusWaitingQueueLabel": "Waiting in Queue",
+  "statusWaitingQueueSubtitle": "Processing soon",
+  "statusScriptReadyLabel": "Script Ready",
+  "statusScriptReadySubtitle": "Review script",
+  "statusComposingPanelLabel": "Composing Panels",
+  "statusComposingPanelSubtitle": "Draft prepared",
+  "statusProcessFailedLabel": "Process Failed",
+  "statusProcessFailedSubtitle": "Please try again",
+  "statusDraftProcessingLabel": "Processing Draft",
+  "statusDraftProcessingSubtitle": "Processing",
+  "statusIllustrationLabel": "Illustration",
+  "statusIllustrationSubtitle": "AI drawing panels",
+  "statusRenderingLabel": "Rendering",
+  "statusRenderingSubtitle": "Creating illustration",
+  "statusWaitingVideoLabel": "Waiting Turn",
+  "statusWaitingVideoSubtitle": "Video soon rendered",
+  "statusVideoEditingLabel": "Video Editing",
+  "statusVideoEditingSubtitle": "Rendering in progress",
+  "statusPagesCount": "{count} pages",
+  "statusPagesCountCheck": "{count} pages ✓",
+  "statusComicReleased": "Published",
+  "statusReadyToRead": "Ready to read",
+
+  "categoryEmptyTitle": "No comics yet",
+  "categoryEmptySubtitle": "Comics of {category} type will be available soon",
+  "categoryCount": "{count} Comics",
+  "categorySortByPopularity": "Sorted by popularity",
+  "categoryLoadError": "Failed to load comics",
+  "commonTryAgain": "Try Again",
+  "commonUntitled": "Untitled",
+
+  "transactionLoadError": "Failed to load transaction history",
+  "transactionErrorSubtitle": "An error occurred while fetching data. Please try again.",
+  "transactionStatusSuccess": "Success",
+  "getPremiumTitle": "Get MamaStoria Premium Access",
+  "getPremiumSubtitle": "Create more freely, publish comics, and get greater income opportunities.",
+  "topUpSelectPackageTitle": "Select Subscription Package :",
+  "subscriptionBenefitFullAccess": "Full access to all features",
+  "subscriptionBenefitPriorityRender": "Priority rendering for your comics",
+  "subscriptionBenefitNoWatermark": "Remove watermarks from your downloads",
+  "subscriptionBenefitSupportAuthor": "Directly support your favorite authors",
+  "subscriptionBenefitIncomeOpportunity": "Open greater income opportunities",
+  "subscriptionBenefitHighQuality": "High quality PDF and Video downloads",
+  "transactionStatusPending": "Pending",
+  "transactionStatusFailed": "Failed",
+  "transactionStatusExpired": "Expired",
+  "statusLabelPending": "PENDING",
+  "statusLabelProcessing": "PROCESSING",
+  "statusLabelGeneratingScript": "GENERATING SCRIPT",
+  "statusLabelProcessingIdea": "PROCESSING IDEA",
+  "statusLabelScriptReady": "SCRIPT READY",
+  "statusLabelRendering": "RENDERING",
+  "statusLabelCompleted": "COMPLETED",
+  "statusLabelFailed": "FAILED",
+  "statusLabelScriptFailed": "SCRIPT FAILED",
+  "statusLabelRenderFailed": "RENDER FAILED",
+  "statusLabelQueued": "QUEUED",
+  "statusLabelIdle": "IDLE",
+  "statusLabelPublished": "PUBLISHED",
+  "statusLabelPartiallyFailed": "PARTIALLY FAILED",
+  "statusLabelStoryGenerated": "STORY GENERATED",
+  "statusLabelCancelled": "CANCELLED",
+  "statusLabelUnknown": "UNKNOWN",
+  "msgAiGeneratingStory": "🤖 AI is creating the story...",
+  "msgAiGeneratingComic": "🤖 AI is creating the comic (images)...",
+  "msgDontCloseApp": "Do not close the app, process running in background",
+  "commonStorySummary": "Story Summary",
+  "commonEditStorySummaryDesc": "Edit the story summary below. The summary will be used as the comic synopsis.",
+  "commonStorySummaryHint": "Story summary...",
+  "statusProcess": "Process Status",
+  "msgStoryGeneratedSuccess": "Story successfully created!",
+  "msgScriptGenerationFailed": "Failed to create script: Your story topic contains sensitive content or violates policy.",
+  "msgNoPanelsYet": "No panels yet",
+  "msgPanelsWillAppear": "Panels will appear after AI finishes creating the script",
+  "msgAiGeneratingStoryWait": "AI is creating your story idea, please wait it takes 1-2 minutes",
+  "msgComicGeneratingWait": "⏳ Comic is being created... AI is creating comic (images). Please wait...",
+  "msgFailedToSave": "Failed to save changes: {error}",
+  "@msgFailedToSave": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+
+  "videoGenerationStart": "Starting video generation...",
+  "statusTextPending": "⏳ Waiting...",
+  "statusTextProcessing": "⚙️ Processing...",
+  "statusTextGeneratingScript": "✍️ Creating script...",
+  "statusTextScriptReady": "✅ Script ready",
+  "statusTextRendering": "🎨 Rendering...",
+  "statusTextDraft": "📝 Draft",
+  "tooltipSelectDraft": "Select Outstanding Draft",
+  "commonComicNumber": "Comic #{number}",
+  "@commonComicNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "videoGenerationSuccess": "Video generation started! You will be notified when ready.",
+  "videoGenerationFailed": "Failed to start video generation: {error}",
+  "panelEmpty": "No comic panels yet.",
+  "panelLoadError": "Failed to load panels: {error}",
+
+  "commonInsufficientToken": "Insufficient tokens, please Top Up.",
+  "commonProcessFailed": "Failed to process: {error}",
+  "comicPublished": "Comic published",
+  "comicPrivated": "Comic set to private",
+  "statusChangeFailed": "Failed to change status: {error}",
+  "watchButtonLabel": "Watch ",
+  "videoProcessingMessage": "Video is processing... You can watch it once finished.",
+  "imageNotGenerated": "Image not generated",
+  "backToEditDraft": "Back to Edit Draft",
+  "actionPublish": "Publish",
+  "commonPanelNumber": "Panel {number}",
+  "@commonPanelNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "commonPageNumber": "Page {number}",
+  "@commonPageNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "commonDialogLabel": "Dialog",
+  "commonCharacterLabel": "Character",
+  "sortPageCount": "Page Count",
+  "sortPopularity": "Popularity",
+  "sortReviews": "Reviews",
+  "sortNewest": "Newest",
+  "sortOldest": "Oldest",
+
+  "editProfileTitle": "Edit Profile",
+  "imagePickerError": "Sorry, an error occurred while picking the image. Please try again.",
+  "profilePhotoUpdated": "Profile photo updated successfully!",
+  "imageUploadError": "Failed to upload image. Please check your internet connection and try again.",
+  "profileInfoUpdated": "Profile information updated successfully.",
+  "profileInfoTitle": "Profile Information",
+  "commonFullName": "Full Name",
+  "commonEnterFullName": "Enter Full Name",
+  "commonEmail": "Email",
+  "commonEnterEmail": "Enter Email",
+  "commonPhoneNumber": "Phone Number",
+  "commonSave": "Save",
+
+  "publicComicShareTitle": "Share comic",
+  "publicComicShareText": "Read comic {title} on Mama Storia! {url}\n\nDownload now!",
+  "publicComicLinkCopied": "Comic link copied successfully",
+  "publicComicOpenAppError": "Failed to open app: {error}",
+  "publicComicCommentsTitle": "Comments",
+  "publicComicLoginPrompt": "Login to view and add comments",
+  "publicComicLogin": "Login",
+  "publicComicSimilarTitle": "Similar Comics",
+  "publicComicDownloadApp": "Download App",
+  "publicComicOpenApp": "Open App",
+  "shareWhatsApp": "WhatsApp",
+  "shareFacebook": "Facebook",
+  "shareX": "X",
+  "shareInstagram": "Instagram",
+  "shareTelegram": "Telegram",
+  "shareLine": "LINE",
+  "shareTikTok": "TikTok",
+  "shareEmail": "Email",
+  "shareCopyLink": "Copy Link",
+  "shareOthers": "Others",
+
+  "comicShareTitle": "Share comic",
+  "comicShareText": "Read comic {title} on Mama Storia! {url}\n\nDownload now!",
+  "comicLinkCopied": "Comic link copied successfully",
+  "comicReportContent": "Report Content",
+  "comicReportBody": "Are you sure you want to report this comic? Our team will review it.",
+  "comicReportSuccess": "Report submitted successfully. Thank you!",
+  "comicCommentsTitle": "Comments ({count})",
+  "comicSimilar": "Similar Comics",
+  "comicCancel": "Cancel",
+
+  "notificationTitle": "Notifications",
+  "notificationMarkAllRead": "Mark All as Read",
+  "notificationEmpty": "No Notifications Yet",
+  "notificationEmptySubtitle": "There's no recent activity yet. Start interacting by creating comics or reading other creators' works!",
+
+  "editDraftTitle": "Edit Draft #{id}",
+  "editDraftRefresh": "Refresh",
+  "editDraftSummary": "Summary",
+  "editDraftPanels": "Panels",
+  "editDraftStatusLabel": "Process status: {status}",
+  "editDraftAiCreating": "🤖 AI is creating the story...",
+  "editDraftAiGenerating": "🤖 AI is creating the comic (images)...",
+  "editDraftDontClose": "Don't close the app, process is running in background",
+  "editDraftSummaryTitle": "Story Summary",
+  "editDraftSummarySubtitle": "Edit the story summary below. The summary will be used as the comic synopsis.",
+  "editDraftSummaryHint": "Story summary...",
+  "editDraftNoPanels": "No panels yet",
+  "editDraftPanelsWillAppear": "Panels will appear after AI finishes creating the script",
+  "editDraftGenerating": "Generating...",
+  "editDraftGenerateComic": "Generate Comic",
+  "editDraftSelectOutstanding": "Select Outstanding Draft",
+  "editDraftComicNumber": "Comic #{id}",
+  "editDraftLoadingMessage": "AI is creating your story idea, please wait a moment, it takes 1-2 minutes",
+  "editDraftScriptFailed": "Failed to create script: Your story topic contains sensitive content or violates policy.",
+  "editDraftStoryCreated": "Story created successfully!",
+  "editDraftComicCreating": "⏳ Comic is being created... AI is creating the comic (images). Please wait...",
+  "editDraftSaveFailed": "Failed to save changes: {error}",
+  "editDraftPanelLoadFailed": "Failed to load panels: {error}",
+  "editDraftTryAgain": "Try Again",
+
+  "comicDetailTitle": "Title",
+  "comicDetailSynopsis": "Synopsis",
+  "comicDetailGenre": "Genre",
+  "comicDetailRelease": "Release",
+  "comicDetailCreator": "Creator",
+  "comicDetailSeeMore": "See more",
+  "comicDetailSeeLess": "See less",
+  "comicDetailAddComment": "Add Comment...",
+  "comicDetailNoComments": "No comments yet for this comic",
+
+  "creditUsageTitle": "Token Usage",
+  "creditUsageSubtitle": "Here is a list of Token usage for reference and feature selection that you can choose:",
+  "creditCurrentBalance": "Current Credit",
+  "creditTopUp": "Top Up",
+  "creditReadWatch": "Read/Watch comic",
+  "creditDownloadPdf": "Download PDF comic",
+  "creditDownloadMp4": "Download MP4 comic",
+  "creditRemoveWatermark": "Sponsor Logo (15 Token)",
+  "creditPrintHd": "Print HD comic",
+  "creditPrintSouvenir": "Print souvenir comic",
+  "creditBadgeActive": "Active",
+  "creditInsufficientTopUp": "Insufficient tokens, please Top Up.",
+  "creditComicNotFound": "Comic data not found.",
+  "creditVideoNotAvailable": "Video not available for this comic.",
+  "creditStoragePermissionRequired": "Storage permission is required to save {type}.",
+  "creditDownloadSuccess": "Download successful! File saved in Download folder",
+  "creditProcessingError": "Processing failed: {error}",
+  "creditSessionExpired": "Your session has expired. Please log in again.",
+  "creditWatermarkRemoved": "Watermark removed successfully!",
+  "creditPanelDataFailed": "Failed to retrieve comic panel data.",
+  "creditNoImagesToDownload": "No images to download.",
+  "creditDownloadingVideo": "Downloading video via server...",
+  "creditDownloadingProgress": "Downloading: {percent}%",
+  "creditProcessingTransaction": "Processing transaction...",
+  "creditStartingPdfGeneration": "Starting PDF generation...",
+  "creditProcessing": "Processing...",
+  "creditSystemError": "System error occurred: {error}",
+
+  "notifCommentTitle": "{userName} commented on comic {comicTitle}",
+  "notifLikeFirstTitle": "First like! Someone liked your comic",
+  "notifLikeFirstMessage": "Great, {comicTitle} is liked by 1 person",
+  "notifLikeMilestoneTitle": "Awesome, comic {comicTitle} has many fans",
+  "notifLikeMilestoneMessage": "Great, {comicTitle} is liked by {count} people",
+  "notifShareTitle": "Cool, someone shared your comic",
+  "notifShareMessage": "{userName} shared comic {comicTitle}",
+  "notifCommissionTitle": "Commission Received",
+  "notifCommissionDownloadMessage": "Someone downloaded your comic video. Yay you got commission!",
+  "notifCommissionPrintMessage": "Someone printed HD comic from your work. Congratulations!",
+  "notifCommissionReadMessage": "Someone read/played your comic (via Service). Yay!",
+  "notifCommissionDownloadPdfMessage": "Someone downloaded your comic PDF. Hooray!",
+  "notifTopupSuccessTitle": "Topup Success! 🎉",
+  "notifTopupSuccessMessage": "Basic purchase of {credits} credits was successful.",
+  "notifComicFinishedTitle": "Comic Finished",
+  "notifComicFinishedMessage": "Comic '{comicTitle}' is finished, let's see your creation!",
+  "notifRequestComicTitle": "Someone requested comic '{comicTitle}'",
+  "notifRequestComicMessage": "Title: {comicTitle}\nName: {userName}\nPhone: {phone}\nAddress: {address}\nNote: {note}",
+  "notifSouvenirTitle": "Yay, you got {token} tokens",
+  "notifSouvenirMessage": "Someone ordered a souvenir comic from your story 🎁",
+  "notifWithdrawalTitle": "Token Withdrawal Request",
+  "notifWithdrawalMessage": "Your token withdrawal request of {token} tokens (≈ {rupiah}) is being processed.",
+  "notifFriendJoinedTitle": "Friend Joined",
+  "notifFriendJoinedMessage": "Your friend {userName} successfully joined using your referral code!",
+  "notifReadCommissionMessage": "Yay! You got {token} token because your comic {comicTitle} was read/watched.",
+  "notifWithdrawalProcessingMessage": "Token withdrawal request is in progress and will be processed in approximately 24 hours. If there are any issues, do not hesitate to contact our support team.",
+  "notifTopupSuccessAltTitle": "Top Up successful, continue creating your best work",
+  "notifTopupSuccessAltMessage": "Hooray, you successfully Topped Up {token} tokens, now you can create as much as you want",
+  "loadingHdMessage1": "Processing, wait 10-15 minutes to make the image result smoother...",
+  "loadingHdMessage2": "Processing, if you exit the token will still be lost and HD pdf printing will fail..",
+  "loadingHdMessage3": "We are improving image resolution for maximum print results...",
+  "loadingHdMessage4": "Please be patient, HD quality requires extra processing time...",
+  "loadingHdMessage5": "This process ensures every comic detail looks sharp when printed...",
+  "loadingHdMessage6": "Almost there! We are arranging pages and compressing documents...",
+  "loadingHdMessage7": "Thank you for waiting, compiling many high-quality images takes time...",
+  "loadingHdMessage8": "Don't close the app, PDF is being assembled for offline reading...",
+  "loadingHdMessage9": "Almost done! Preparing save dialog for you...",
+  "loadingStandardMessage1": "Processing, please wait 2-3 minutes...",
+  "loadingStandardMessage2": "Please be patient, downloading images...",
+  "loadingStandardMessage3": "Arranging PDF pages...",
+  "loadingStandardMessage4": "Thank you for waiting...",
+  "loadingStandardMessage5": "Almost done! Preparing document...",
+  "@notifCommentTitle": {
+    "placeholders": {
+      "userName": { "type": "String" },
+      "comicTitle": { "type": "String" }
+    }
+  },
+  "@notifLikeFirstMessage": {
+    "placeholders": {
+      "comicTitle": { "type": "String" }
+    }
+  },
+  "@notifLikeMilestoneMessage": {
+    "placeholders": {
+      "comicTitle": { "type": "String" },
+      "count": { "type": "int" }
+    }
+  },
+  "@notifShareMessage": {
+    "placeholders": {
+      "userName": { "type": "String" },
+      "comicTitle": { "type": "String" }
+    }
+  },
+  "@notifTopupSuccessMessage": {
+    "placeholders": {
+      "credits": { "type": "String" }
+    }
+  },
+  "@notifComicFinishedMessage": {
+    "placeholders": {
+      "comicTitle": { "type": "String" }
+    }
+  },
+  "@notifRequestComicTitle": {
+    "placeholders": {
+      "comicTitle": { "type": "String" }
+    }
+  },
+  "@notifRequestComicMessage": {
+    "placeholders": {
+      "comicTitle": { "type": "String" },
+      "userName": { "type": "String" },
+      "phone": { "type": "String" },
+      "address": { "type": "String" },
+      "note": { "type": "String" }
+    }
+  },
+  "@notifSouvenirTitle": {
+    "placeholders": {
+      "token": { "type": "String" }
+    }
+  },
+  "@notifWithdrawalMessage": {
+    "placeholders": {
+      "token": { "type": "String" },
+      "rupiah": { "type": "String" }
+    }
+  },
+  "@notifFriendJoinedMessage": {
+    "placeholders": {
+      "userName": { "type": "String" }
+    }
+  },
+  "@notifReadCommissionMessage": {
+    "placeholders": {
+      "token": { "type": "String" },
+      "comicTitle": { "type": "String" }
+    }
+  },
+  "@notifTopupSuccessAltMessage": {
+    "placeholders": {
+      "token": { "type": "String" }
+    }
+  }
+,
+  "storyContentWarning": "Ensure your story involves no Sexual content, Extreme Violence, or Hate Speech. AI will automatically reject such stories.",
+  "profilePremiumActive": "Premium Active",
+  "profilePremiumInactive": "Premium Inactive",
+  "profileWatermarkRemovalsLeft": "watermark removals left",
+  "profileNoWatermarkRemovals": "No watermark removals remaining",
+  "profileUpgradePremium": "Upgrade to Premium",
+  "profileRenewPremium": "Renew Premium",
+  "profileSponsorWatermark": "Sponsor Watermark",
+  "profileRemoveSponsorWatermark": "Remove Watermark",
+  "adminAddSponsor": "Add Sponsor",
+  "adminManageSponsors": "Manage Sponsors",
+  "adminSponsorName": "Sponsor Name",
+  "adminSponsorUrl": "Sponsor URL",
+  "adminUploadLogo": "Upload Logo",
+  "adminSponsorActive": "Active",
+  "adminSponsorDeactivate": "Deactivate",
+  "profilePremiumBenefits": "Premium Benefits",
+  "profileWatermarkRemoval10Times": "Remove watermarks up to 10 times per month",
+  "profilePremiumNoExpiry": "Premium subscription does not expire",
+  "profileSelectPaymentMethod": "Select Payment Method",
+  "profileMultiplePaymentOptions": "Multiple payment options available",
+  "profileManualTransfer": "Manual Bank Transfer",
+  "profileContactAdmin": "Contact admin for details",
+  "profilePremiumActivated": "Premium Activated!",
+  "profilePremiumActivatedDesc": "Your premium subscription is now active. Enjoy all premium benefits!",
+  "commonOK": "OK",
+  "notifReferralCommissionTitle": "Hooray, you got {token} token commission from your referral friend",
+  "@notifReferralCommissionTitle": {
+    "placeholders": {
+      "token": { "type": "String" }
+    }
+  },
+  "notifReferralCommissionMessage": "Your friend {friendName} made their first Top Up. Yay you got {token} token",
+  "@notifReferralCommissionMessage": {
+    "placeholders": {
+      "friendName": { "type": "String" },
+      "token": { "type": "String" }
+    }
+  },
+  "commissionReferralDescription": "You got {token} token commission from your referral friend",
+  "@commissionReferralDescription": {
+    "placeholders": {
+      "token": { "type": "String" }
+    }
+  }
+}
